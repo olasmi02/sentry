@@ -8,10 +8,11 @@ tags: devchallenge, sentrychallenge, ai, python
 
 <!--
 BEFORE YOU PUBLISH
-1. Replace every [FILL: ...] with numbers from your own Sentry dashboard and run summary.
-2. Read every [CHECK: ...] and keep the sentence only if your traces show it. Delete it otherwise.
-3. Add your screenshots and demo video link.
-4. Delete this comment block.
+1. The numbers below come from the runs on 19 December 2026 (Sentry project ticket-triage-agent). If you run again, update them.
+2. Replace the remaining [FILL: ...] items: demo video, GitHub link (or delete that section), screenshots, and "What I'd do next".
+3. Read the "surprised me" sentence and reword it in your own words if you like.
+4. Screenshots: the mock run also sits under helpdesk-triage-tuned as model "mock-gemini". Filter to gemini-3.5-flash-lite, or the tuned numbers will include fake tokens. Crop out your DSN and keys.
+5. Delete this comment block.
 Check the challenge page for the exact submission template and tags before you post.
 -->
 
@@ -30,7 +31,7 @@ At the end it returns a category, a priority from P1 to P4, the likely cause, a 
 
 I picked helpdesk triage because it's the kind of IT work I know. Most of the time on a ticket goes on gathering context: which device, is the service down for everyone, have we fixed this before. An agent can do that part.
 
-It runs on the Gemini API ([FILL: model name]) on the free tier, in Python. The data is made-up sample data: six tickets, five devices, six services and 20 knowledge base articles.
+It runs on the Gemini API (`gemini-3.5-flash-lite`) on the free tier, in Python. The data is made-up sample data: six tickets, five devices, six services and 20 knowledge base articles.
 
 ## Demo
 
@@ -87,56 +88,60 @@ I kept the first version of the agent as a `baseline` profile and the fixed one 
 
 I ran all six tickets through the first version and opened the AI Agents dashboard. The answers looked reasonable. The traces didn't.
 
-**The system prompt was most of the bill.** My first version pasted the whole knowledge base into the system prompt "so the model knows every fix". Every chat span carried it, on every step of every ticket. [FILL: average input tokens per chat span, baseline] input tokens per call, for a ticket that is two sentences long.
+**The system prompt was most of the bill.** My first version pasted the whole knowledge base into the system prompt "so the model knows every fix". Every chat span carried it, on every step of every ticket. The first call on each ticket came in at about 1,950 input tokens, for a ticket that is two sentences long. Across all baseline chat spans the average was 2,170.
 
-Fix: the knowledge base now sits behind `search_known_fixes`, which returns the top three matches only. Average input tokens per call went to [FILL: tuned number].
+Fix: the knowledge base now sits behind `search_known_fixes`, which returns the top three matches only. The first call dropped to about 670 tokens, and the average per call went to 876.
 
-**`LT 42` is not `LT-0042`.** People don't type asset tags the way the inventory stores them. The baseline `lookup_device` did an exact match, so the Tool Errors widget lit up on [FILL: number] of the six tickets. The AI Spans view showed the pattern: the model tried `LT 42`, got an error, tried `LT42`, got another error, then [CHECK: guessed `LT-0042` / gave up]. Each failed guess cost a full model call with the whole conversation resent.
+**`LT 42` is not `LT-0042`.** People don't type asset tags the way the inventory stores them. The baseline `lookup_device` did an exact match, so the Tool Errors widget lit up on two of the six tickets. The AI Spans view showed what the model sent: `lt-0117` for TCK-1002 and `LT-7` for TCK-1006. Gemini actually got "LT 42" right on its own and asked for `LT-0042`. It just didn't know the inventory pads tags to four digits or that it's case sensitive.
 
-Fix: the tool normalises the tag before looking it up, and returns a plain "not found, carry on without it" instead of raising. Tool errors on the tuned run: [FILL: number].
+What I didn't expect: after the error it never tried again. It wrote the triage anyway, with no device details, and the final answer gave no sign anything had gone wrong. Without the trace I'd have had no idea.
 
-**Tool results grew the conversation.** The device record came back with its full repair history, and the search tool returned every match in full. Those results go back to the model on the next step, so each step was more expensive than the one before. [CHECK: The input token count climbed from [FILL] to [FILL] across one ticket's chat spans.]
+Fix: the tool normalises the tag before looking it up (`LT-7` becomes `LT-0007`), and returns a plain "not found, carry on without it" instead of raising. Tool errors on the tuned run: 0.
 
-Fix: trimmed results. The device tool returns six fields and the last two history entries.
+**Tool results grew the conversation.** The device record came back with its full repair history, and the search tool returned every match in full. Those results go back to the model on the next step, so the second call always cost more than the first. On TCK-1001 the input went from 1,951 tokens on the first call to 2,799 on the second.
 
-**Free-text JSON.** The first version asked the model to "reply with ONLY a JSON object". [CHECK: On [FILL: number] tickets it wrapped the JSON in a code fence or added a sentence, my parser failed, and the retry cost another chat span.] [CHECK: Or: it worked every time, but the retry path was still there waiting to cost money.]
+Fix: trimmed results. The device tool returns six fields and the last two history entries. The same ticket on the tuned profile went from 676 to 1,239.
+
+**Free-text JSON.** The first version asked the model to "reply with ONLY a JSON object". It worked every time: six tickets, six answers my parser read, no retries. The retry path was still sitting there, waiting to cost an extra chat span the day the model wraps its answer in a code fence.
 
 Fix: a `submit_triage` tool with a schema, including an enum for the priority. The model calls it once at the end and I validate the arguments in the tool.
 
-**No real step limit.** The baseline allowed 12 steps. [CHECK: Ticket [FILL] took [FILL] model calls.] The tuned version caps it at 6 and reuses the result when the model repeats an identical tool call. [CHECK: Cache hits: [FILL].]
+**The step limit never came into play.** I expected the baseline to wander. It didn't: every ticket took exactly two model calls, in both versions, because Gemini asked for all the tools it wanted in a single turn. The tuned version still caps the loop at 6 steps and reuses the result when the model repeats an identical tool call, but in this run there were no repeats to reuse. I'm keeping both as guardrails, not as wins.
 
-[CHECK: If Gemini returned 429 during your run, add a line here: the free tier's per-minute limit showed up as failed chat spans, which is what made me add the pause between tickets and the retry.]
+One number went the "wrong" way. Tool calls doubled, from 10 to 20. The tuned prompt tells the model to check the device, the service and the knowledge base once each, and `submit_triage` counts as a tool call too (six of the 20). Tool calls are cheap here; model calls and tokens are what cost money.
 
 Before and after, across the same six tickets:
 
 | | Baseline | Tuned |
 |---|---|---|
-| Model calls | [FILL] | [FILL] |
-| Tool calls | [FILL] | [FILL] |
-| Tool errors | [FILL] | [FILL] |
-| Input tokens | [FILL] | [FILL] |
-| Output tokens | [FILL] | [FILL] |
-| Total latency | [FILL] s | [FILL] s |
-| Estimated cost (from Sentry) | [FILL] | [FILL] |
+| Model calls | 12 | 12 |
+| Tool calls | 10 | 20 |
+| Tool errors | 2 | 0 |
+| Input tokens | 26,034 | 10,515 |
+| Output tokens | 1,707 | 1,435 |
+| Total latency | 16.1 s | 14.6 s |
+| Estimated cost (from Sentry) | $0.0121 | $0.0067 |
 
-I ran this on Gemini's free tier, so it cost me nothing. The cost row is Sentry's estimate at paid prices, which is what it would cost on a paid key. [CHECK: delete the cost row if Sentry shows no cost for this model.]
+I ran this on Gemini's free tier, so it cost me nothing. The cost row is Sentry's estimate at paid prices, which is what it would cost on a paid key. That's 60% fewer input tokens and roughly 45% less cost for the same six tickets.
 
-The part that surprised me most: [FILL: one honest sentence about what you didn't expect, in your own words].
+The tuned prompt also has a phishing rule the baseline didn't. The baseline gave the phishing ticket (TCK-1005) P2 and didn't escalate it; the tuned version gave it P1 and escalated. That one is a prompt fix, not something the traces found, but it's the change I'd care about most on a real helpdesk.
+
+The part that surprised me most: the baseline still called `search_known_fixes` on five of the six tickets, even though the whole knowledge base was already in its prompt. I was paying for the same articles twice.
 
 ## Traces and Screenshots
 
-<!-- Suggested screenshots. Crop out your DSN, org name if you want, and any keys. -->
+<!-- Suggested screenshots. Crop out your DSN, org name if you want, and any keys. Filter the tuned pipeline to model gemini-3.5-flash-lite so the mock run doesn't show. -->
 
 1. AI Agents dashboard, Overview tab, baseline and tuned side by side. [FILL: screenshot]
-2. A baseline trace in the AI Spans view, showing the failed `lookup_device` calls. [FILL: screenshot]
-3. The same ticket on the tuned profile: fewer spans, smaller input tokens. [FILL: screenshot]
+2. A baseline trace in the AI Spans view, showing the failed `lookup_device` call (TCK-1002 or TCK-1006). [FILL: screenshot]
+3. The same ticket on the tuned profile: no tool error, smaller input tokens. [FILL: screenshot]
 4. The Tools tab, with the error counts per tool. [FILL: screenshot]
 5. The Conversations view for one ticket. [FILL: screenshot]
 
 ## Bonus
 
-- **Broken tool calls:** the asset tag problem above came straight from the Tool Errors widget.
-- **Wasted tokens:** the knowledge base in the system prompt and the untrimmed tool results.
+- **Broken tool calls:** the asset tag problem above came straight from the Tool Errors widget, and the AI Spans view showed the model quietly carrying on without the device.
+- **Wasted tokens:** the knowledge base in the system prompt, searched again anyway, plus the untrimmed tool results.
 - **Conversations:** every ticket and profile is grouped by conversation id, so you can read one ticket's whole run as a chat.
 
 What I'd do next: [FILL or delete: for example, run it on a week of real, anonymised tickets with `CAPTURE_CONTENT=false`, or set an alert when a run goes over a token budget].
