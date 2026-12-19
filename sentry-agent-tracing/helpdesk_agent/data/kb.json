@@ -1,0 +1,122 @@
+[
+  {
+    "id": "KB-01",
+    "title": "Outlook repeated password prompts",
+    "body": "Repeated credential prompts in classic Outlook are usually a stale token. Sign out of all Office apps (File > Account > Sign out), close Outlook, clear Credential Manager entries starting with MicrosoftOffice, then sign in again. If many users report it at once, check the Microsoft 365 service health first.",
+    "area": "email"
+  },
+  {
+    "id": "KB-02",
+    "title": "VPN authentication failed after password change",
+    "body": "The VPN client caches the old password. Open the VPN client, remove the saved profile credentials, and connect again with the new password. If the account is locked after repeated failures, unlock it in the admin centre.",
+    "area": "vpn"
+  },
+  {
+    "id": "KB-03",
+    "title": "Print jobs stuck in queue",
+    "body": "Restart the Print Spooler service on the print server, clear the stuck jobs for the affected queue, then power cycle the printer. If jobs stick again, check printer firmware and the network port.",
+    "area": "printing"
+  },
+  {
+    "id": "KB-04",
+    "title": "Slow laptop with loud fan",
+    "body": "Check Task Manager for high CPU processes, pending Windows updates and the last reboot time. A reboot after updates often fixes it. Loud fans with fast battery drain on an older device may point to battery wear or dust; check battery health report (powercfg /batteryreport).",
+    "area": "hardware"
+  },
+  {
+    "id": "KB-05",
+    "title": "Reporting a suspected phishing email",
+    "body": "Do not click links or open attachments. Use the Report button in Outlook (Report > Phishing). IT will check the message and block the sender across the tenant. If you clicked or entered your password, tell IT immediately so the password can be reset and sessions revoked.",
+    "area": "security"
+  },
+  {
+    "id": "KB-06",
+    "title": "SharePoint library missing from File Explorer",
+    "body": "If a synced library disappears, check the OneDrive icon for sync errors, then open the library in the browser and click Sync again. Confirm the user still has permission on the site; a removed group membership hides the folder.",
+    "area": "sharepoint"
+  },
+  {
+    "id": "KB-07",
+    "title": "Teams calls dropping",
+    "body": "Check Wi-Fi signal and switch to a wired connection if possible. Clear the Teams cache and update the client.",
+    "area": "teams"
+  },
+  {
+    "id": "KB-08",
+    "title": "Wi-Fi connected but no internet",
+    "body": "Forget the network and reconnect, run ipconfig /release and /renew, and check whether other users on the same access point are affected.",
+    "area": "wifi"
+  },
+  {
+    "id": "KB-09",
+    "title": "New starter laptop setup",
+    "body": "Enrol the device in Intune, assign the standard apps group, set up MFA and confirm BitLocker is on before handover.",
+    "area": "onboarding"
+  },
+  {
+    "id": "KB-10",
+    "title": "Leaver offboarding",
+    "body": "Block sign-in, convert the mailbox to shared, remove licences, wipe the device and collect hardware.",
+    "area": "offboarding"
+  },
+  {
+    "id": "KB-11",
+    "title": "MFA app lost or new phone",
+    "body": "Verify identity by a call back to a known number, then require re-registration of MFA methods in Entra ID.",
+    "area": "security"
+  },
+  {
+    "id": "KB-12",
+    "title": "Mailbox full warning",
+    "body": "Archive old items with Online Archive, empty Deleted Items, and check large attachments. Real mailbox full warnings come from Outlook itself, never from an email asking you to click a link.",
+    "area": "email"
+  },
+  {
+    "id": "KB-13",
+    "title": "Excel file locked for editing",
+    "body": "Check who has the file open in SharePoint, ask them to close it, or wait for the lock to expire. Co-authoring works best when opened from SharePoint, not email attachments.",
+    "area": "sharepoint"
+  },
+  {
+    "id": "KB-14",
+    "title": "Monitor not detected on dock",
+    "body": "Update dock firmware and display drivers, try another cable, and check the dock power supply.",
+    "area": "hardware"
+  },
+  {
+    "id": "KB-15",
+    "title": "Password reset request",
+    "body": "Use self-service password reset if registered. Otherwise verify identity and reset in the admin centre, then remind the user to update cached passwords on the VPN client and phone mail apps.",
+    "area": "security"
+  },
+  {
+    "id": "KB-16",
+    "title": "Browser keeps redirecting",
+    "body": "Check extensions, reset the browser, and run a Defender full scan.",
+    "area": "security"
+  },
+  {
+    "id": "KB-17",
+    "title": "Software install request",
+    "body": "Check if the app is in Company Portal. If not, raise an approval request with the line manager and IT.",
+    "area": "software"
+  },
+  {
+    "id": "KB-18",
+    "title": "Calendar sharing not working",
+    "body": "Share from Outlook on the web and confirm the permission level. Delegates may need to remove and re-add the shared calendar.",
+    "area": "email"
+  },
+  {
+    "id": "KB-19",
+    "title": "Battery not charging",
+    "body": "Try another charger, check the battery health report, and log a warranty claim if within warranty.",
+    "area": "hardware"
+  },
+  {
+    "id": "KB-20",
+    "title": "Out of warranty hardware fault",
+    "body": "Get a repair quote and compare with replacement cost. Devices over 3 years old are usually replaced.",
+    "area": "hardware"
+  }
+]

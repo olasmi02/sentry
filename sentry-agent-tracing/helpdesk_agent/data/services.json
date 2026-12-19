@@ -1,0 +1,8 @@
+{
+  "email": {"status": "degraded", "note": "Microsoft 365 advisory: some users see repeated sign-in prompts in classic Outlook after a token service change. Workaround: sign out of Office apps and sign in again, or switch to new Outlook.", "since": "2026-12-19T06:30:00"},
+  "vpn": {"status": "operational", "note": "VPN uses the same password as Microsoft 365. Cached credentials on the client are not updated after a password change.", "since": "2026-12-01T00:00:00"},
+  "sharepoint": {"status": "operational", "note": "", "since": "2026-12-10T00:00:00"},
+  "teams": {"status": "operational", "note": "", "since": "2026-12-10T00:00:00"},
+  "printing": {"status": "operational", "note": "Print server queue for PR-0002 shows 14 jobs stuck since 2026-12-18 16:12.", "since": "2026-12-18T16:12:00"},
+  "wifi": {"status": "operational", "note": "", "since": "2026-12-10T00:00:00"}
+}

@@ -1,0 +1,38 @@
+[
+  {
+    "id": "TCK-1001",
+    "from": "ada.okafor@example.org",
+    "subject": "Outlook keeps asking for password",
+    "body": "Since this morning Outlook on my laptop keeps popping up a password box every 5 minutes. I type it and it comes back. My laptop tag is LT 42. Teams works fine."
+  },
+  {
+    "id": "TCK-1002",
+    "from": "tunde.bello@example.org",
+    "subject": "Can't connect to VPN from home",
+    "body": "Working from home today and the VPN says 'authentication failed'. I changed my password on Friday. Laptop is lt-0117."
+  },
+  {
+    "id": "TCK-1003",
+    "from": "chioma.eze@example.org",
+    "subject": "Printer on 2nd floor not printing",
+    "body": "Jobs go to the 2nd floor printer and just sit in the queue. Three of us have tried. It was fine yesterday."
+  },
+  {
+    "id": "TCK-1004",
+    "from": "ada.okafor@example.org",
+    "subject": "Laptop very slow and fan loud",
+    "body": "My laptop (LT-0042) has been very slow all week, fan is loud even with only Chrome open. Battery also drains fast."
+  },
+  {
+    "id": "TCK-1005",
+    "from": "ibrahim.musa@example.org",
+    "subject": "Suspicious email asking me to verify my account",
+    "body": "I got an email saying my mailbox is full and I should click a link to verify my account or lose my emails. The sender looks like IT but the address is strange. I did not click. Should I?"
+  },
+  {
+    "id": "TCK-1006",
+    "from": "grace.adeyemi@example.org",
+    "subject": "Shared drive folder missing",
+    "body": "The Finance folder on SharePoint has disappeared from my synced files in File Explorer. I need it for month end today. My laptop is LT 7."
+  }
+]
