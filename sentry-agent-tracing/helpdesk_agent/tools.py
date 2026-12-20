@@ -23,6 +23,8 @@ KB = _load("kb.json")
 ASSETS = _load("assets.json")
 SERVICES = _load("services.json")
 TICKETS = _load("tickets.json")
+EVAL_TICKETS = _load("eval_tickets.json")  # 50 labelled tickets for eval.py
+ALL_TICKETS = TICKETS + EVAL_TICKETS
 
 
 class ToolError(Exception):
@@ -97,7 +99,9 @@ def check_service_status(service, profile="tuned"):
 
 def get_user_recent_tickets(email, profile="tuned"):
     """List other recent tickets raised by the same person, to spot repeat problems."""
-    mine = [t for t in TICKETS if t["from"].lower() == email.strip().lower()]
+    # Never hand the eval answers ("expected") to the model.
+    mine = [{k: v for k, v in t.items() if k != "expected"}
+            for t in ALL_TICKETS if t["from"].lower() == email.strip().lower()]
     if profile == "baseline":
         return {"tickets": mine}
     return {"tickets": [{"id": t["id"], "subject": t["subject"]} for t in mine]}

@@ -97,3 +97,35 @@ if __name__ == "__main__":
         print(s.get("name"), "|", _attr(s, "sentry.op"), "| agent:", _attr(s, "gen_ai.agent.name"),
               "| conv:", _attr(s, "gen_ai.conversation.id"), "| in:", _attr(s, "gen_ai.usage.input_tokens"))
     print("all offline checks passed")
+
+
+def test_eval_scores_on_spans():
+    """The labelled tickets get a score on the agent span, and a missed security escalation becomes an issue."""
+    from helpdesk_agent.tools import EVAL_TICKETS
+    transport = CaptureTransport()
+    init_sentry(transport=transport, dsn="https://public@o0.ingest.sentry.io/0")
+    agent = TriageAgent(make_client(mock=True), "mock-gemini", profile="tuned")
+    sec = [t for t in EVAL_TICKETS if t["expected"]["escalate"] is True and "security" in t["expected"]["category"]]
+    for t in EVAL_TICKETS[:3] + sec[:1]:
+        _, stats = agent.triage(t, run_label="test")
+        assert "score" in stats["eval"]
+        assert "expected" not in json.dumps(stats.get("decision") or {})
+    sentry_sdk.flush()
+    spans = _spans(transport)
+    agents = [s for s in spans if (_attr(s, "sentry.op") or s.get("op")) == "gen_ai.invoke_agent"]
+    assert all(_attr(s, "helpdesk.eval.score") is not None for s in agents)
+    events = [item.payload.json for env in transport.envelopes for item in env.items if item.type == "event"]
+    assert any((e or {}).get("message") == "Security ticket not escalated" or
+               ((e or {}).get("logentry") or {}).get("message") == "Security ticket not escalated" for e in events)
+
+
+def test_eval_tickets_are_well_formed():
+    from helpdesk_agent.tools import EVAL_TICKETS, ASSETS
+    from helpdesk_agent.scoring import CATEGORIES
+    assert len(EVAL_TICKETS) == 50
+    assert len({t["id"] for t in EVAL_TICKETS}) == 50
+    for t in EVAL_TICKETS:
+        e = t["expected"]
+        assert set(e["category"]) <= set(CATEGORIES)
+        assert set(e["priority"]) <= {"P1", "P2", "P3", "P4"}
+        assert e["device"] is None or e["device"] in ASSETS

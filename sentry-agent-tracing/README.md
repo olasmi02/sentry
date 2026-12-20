@@ -69,6 +69,25 @@ python run.py --profile tuned --ticket TCK-1005
 
 The free tier has per-minute limits. The script waits 6 seconds between tickets (`--pause` changes it), and if Gemini answers 429 it waits and retries up to 3 times. Those waits show up in Sentry as failed chat spans, which is worth a mention in the write-up if it happens.
 
+## Scored test on 50 labelled tickets
+
+`helpdesk_agent/data/eval_tickets.json` has 50 made-up tickets written the way people really type them (`LT15`, `pr2`, `lt 56`, one tag that is not in the inventory). Each one lists the right category, the acceptable priority, whether it should be escalated, and the device the agent should find. Some tickets honestly accept two categories or two priorities.
+
+```bash
+python eval.py --mock --limit 5          # wiring check, no key needed, numbers are not real
+python eval.py --profile baseline        # first version, 50 tickets
+python eval.py --profile tuned           # fixed version, 50 tickets
+python eval.py --profile tuned --model gemma-4-26b-a4b-it   # open-weight Gemma through the same Gemini API
+python eval.py --report                  # side-by-side table from the saved results
+```
+
+Results are saved after every ticket in `results/`, so if the free tier's daily limit stops a run, run the same command again later and it carries on.
+
+The score for every ticket also goes onto its agent span in Sentry, so you can filter and chart by it:
+`helpdesk.eval.score`, `helpdesk.eval.all_correct`, `helpdesk.eval.category_ok`, `helpdesk.eval.priority_ok`, `helpdesk.eval.escalate_ok`, `helpdesk.eval.device_ok`, `helpdesk.eval.given_category`, `helpdesk.eval.given_priority`.
+
+A security ticket that the agent did not escalate is also sent to Sentry as an issue ("Security ticket not escalated"), grouped per profile, so it can drive an alert.
+
 ## Where to look in Sentry
 
 - Dashboards > AI Agents: Overview, Models and Tools tabs. Compare the two pipeline names `helpdesk-triage-baseline` and `helpdesk-triage-tuned`. In Explore > Traces you can also search on `helpdesk.profile`.

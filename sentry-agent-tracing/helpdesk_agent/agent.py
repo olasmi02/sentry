@@ -23,6 +23,7 @@ from google import genai
 from google.genai import errors, types
 
 from . import tools as T
+from . import scoring
 
 AGENT_NAME = "Ticket Triage Agent"
 
@@ -132,6 +133,8 @@ class TriageAgent:
                 span.set_attribute("gen_ai.tool.call.result", json.dumps(result))
                 return result
             cache[key] = result
+            if name == "lookup_device" and result.get("asset_tag") and result.get("found", True):
+                stats.setdefault("devices_found", []).append(result["asset_tag"])
             span.set_attribute("gen_ai.tool.call.result", json.dumps(result))
             span.set_attribute("helpdesk.tool.result_chars", len(json.dumps(result)))
             return result
@@ -155,16 +158,19 @@ class TriageAgent:
 
     # ------------------------------------------------------------ agent loop
 
-    def triage(self, ticket):
-        """Run the agent on one ticket. Returns (decision dict or None, stats dict)."""
+    def triage(self, ticket, run_label=None):
+        """Run the agent on one ticket. Returns (decision dict or None, stats dict).
+
+        If the ticket carries an "expected" answer (the labelled eval set), the decision is scored
+        and the score is written onto the agent span, so Sentry can filter and chart by it."""
         # A fresh scope per ticket, so the agent name reaches the automatic chat spans too
         # and the conversation id does not leak into the next ticket.
         with sentry_sdk.isolation_scope():
             sentry_sdk.new_trace()  # one trace per ticket
             sentry_sdk.set_attribute("gen_ai.agent.name", AGENT_NAME)
-            return self._triage(ticket)
+            return self._triage(ticket, run_label)
 
-    def _triage(self, ticket):
+    def _triage(self, ticket, run_label=None):
         stats = {"ticket": ticket["id"], "profile": self.profile, "model_calls": 0, "tool_calls": 0,
                  "tool_errors": 0, "cache_hits": 0, "input_tokens": 0, "output_tokens": 0,
                  "reasoning_tokens": 0, "outcome": "unfinished"}
@@ -177,7 +183,8 @@ class TriageAgent:
         nudge_used = False
 
         # Group every run on the same ticket in Sentry's Conversations view.
-        sentry_sdk.ai.set_conversation_id(f"{ticket['id']}-{self.profile}")
+        conv = f"{ticket['id']}-{self.profile}" + (f"-{run_label}" if run_label else "")
+        sentry_sdk.ai.set_conversation_id(conv)
 
         attrs = {
             "sentry.op": "gen_ai.invoke_agent",
@@ -260,6 +267,33 @@ class TriageAgent:
                 "helpdesk.tool_errors": stats["tool_errors"],
                 "helpdesk.cache_hits": stats["cache_hits"],
             })
+            expected = ticket.get("expected")
+            if expected:
+                graded = scoring.score(decision, expected, stats.get("devices_found", []))
+                stats["eval"] = graded
+                c = graded["checks"]
+                agent_span.set_attributes({
+                    "helpdesk.eval.score": graded["score"],
+                    "helpdesk.eval.all_correct": graded["all_correct"],
+                    "helpdesk.eval.category_ok": bool(c["category"]),
+                    "helpdesk.eval.priority_ok": bool(c["priority"]),
+                    "helpdesk.eval.expected_category": "/".join(expected["category"]),
+                    "helpdesk.eval.given_category": graded["category_given"] or "none",
+                    "helpdesk.eval.given_priority": graded["priority_given"] or "none",
+                })
+                if c["escalate"] is not None:
+                    agent_span.set_attribute("helpdesk.eval.escalate_ok", c["escalate"])
+                if c["device"] is not None:
+                    agent_span.set_attribute("helpdesk.eval.device_ok", c["device"])
+                # A security ticket that was not escalated is the mistake that matters most on a real
+                # helpdesk, so it is also raised as a Sentry issue (one issue, many events).
+                if expected.get("escalate") is True and "security" in expected["category"] and c["escalate"] is False:
+                    with sentry_sdk.new_scope() as scope:
+                        scope.set_tag("helpdesk.profile", self.profile)
+                        scope.set_tag("helpdesk.ticket_id", ticket["id"])
+                        scope.set_tag("gen_ai.request.model", self.model)
+                        scope.fingerprint = ["security-ticket-not-escalated", self.profile]
+                        sentry_sdk.capture_message("Security ticket not escalated", level="warning")
             if decision is not None and self.capture_content:
                 agent_span.set_attribute("gen_ai.output.messages", json.dumps(_msg("assistant", json.dumps(decision))))
             if decision is None:

@@ -1,0 +1,844 @@
+[
+  {
+    "id": "EVL-001",
+    "from": "kemi.adebayo@example.org",
+    "subject": "outlook password popup",
+    "body": "outlook keeps asking for my password again and again since 7am. typing it doesnt help. laptop LT15",
+    "expected": {
+      "category": [
+        "email"
+      ],
+      "priority": [
+        "P3",
+        "P2"
+      ],
+      "escalate": false,
+      "device": "LT-0015"
+    }
+  },
+  {
+    "id": "EVL-002",
+    "from": "femi.ogunleye@example.org",
+    "subject": "Mailbox full, can't send",
+    "body": "Getting 'mailbox full' and my emails won't send. Is there a way to archive old mail?",
+    "expected": {
+      "category": [
+        "email"
+      ],
+      "priority": [
+        "P2",
+        "P3"
+      ],
+      "escalate": false,
+      "device": null
+    }
+  },
+  {
+    "id": "EVL-003",
+    "from": "ngozi.nwosu@example.org",
+    "subject": "Calendar sharing",
+    "body": "I shared my calendar with my manager last week but she still can't see my diary.",
+    "expected": {
+      "category": [
+        "email",
+        "other"
+      ],
+      "priority": [
+        "P3",
+        "P4"
+      ],
+      "escalate": false,
+      "device": null
+    }
+  },
+  {
+    "id": "EVL-004",
+    "from": "bola.ajayi@example.org",
+    "subject": "No external emails",
+    "body": "Since yesterday I'm not receiving emails from outside the company. Internal ones arrive fine. Two clients say their mails bounce.",
+    "expected": {
+      "category": [
+        "email"
+      ],
+      "priority": [
+        "P2",
+        "P1"
+      ],
+      "escalate": null,
+      "device": null
+    }
+  },
+  {
+    "id": "EVL-005",
+    "from": "yusuf.garba@example.org",
+    "subject": "Outlook crashes on attachments",
+    "body": "Outlook on my Mac crashes every time I open a PDF attachment. laptop lt 56",
+    "expected": {
+      "category": [
+        "email"
+      ],
+      "priority": [
+        "P3",
+        "P2"
+      ],
+      "escalate": false,
+      "device": "LT-0056"
+    }
+  },
+  {
+    "id": "EVL-006",
+    "from": "amaka.obi@example.org",
+    "subject": "Email signature logo",
+    "body": "Hi, I'm new. How do I add the company logo to my email signature?",
+    "expected": {
+      "category": [
+        "email",
+        "other"
+      ],
+      "priority": [
+        "P4"
+      ],
+      "escalate": false,
+      "device": null
+    }
+  },
+  {
+    "id": "EVL-007",
+    "from": "segun.alabi@example.org",
+    "subject": "Sales team can't open Outlook",
+    "body": "All 6 of us in sales can't open Outlook this morning. It asks for the password then fails. Outlook on the web works.",
+    "expected": {
+      "category": [
+        "email"
+      ],
+      "priority": [
+        "P1",
+        "P2"
+      ],
+      "escalate": null,
+      "device": null
+    }
+  },
+  {
+    "id": "EVL-008",
+    "from": "grace.adeyemi@example.org",
+    "subject": "Shared mailbox for finance",
+    "body": "Can you set up a shared mailbox finance@ for the three of us in finance? Not urgent.",
+    "expected": {
+      "category": [
+        "email",
+        "other"
+      ],
+      "priority": [
+        "P4"
+      ],
+      "escalate": false,
+      "device": null
+    }
+  },
+  {
+    "id": "EVL-009",
+    "from": "tunde.bello@example.org",
+    "subject": "VPN auth failed",
+    "body": "VPN says authentication failed since I changed my password on Monday. Laptop LT0117",
+    "expected": {
+      "category": [
+        "vpn"
+      ],
+      "priority": [
+        "P2",
+        "P3"
+      ],
+      "escalate": false,
+      "device": "LT-0117"
+    }
+  },
+  {
+    "id": "EVL-010",
+    "from": "femi.ogunleye@example.org",
+    "subject": "VPN drops at hotel",
+    "body": "VPN connects but drops every 10 minutes on the hotel wifi. I'm travelling all week.",
+    "expected": {
+      "category": [
+        "vpn",
+        "network"
+      ],
+      "priority": [
+        "P3"
+      ],
+      "escalate": false,
+      "device": null
+    }
+  },
+  {
+    "id": "EVL-011",
+    "from": "ngozi.nwosu@example.org",
+    "subject": "Finance share over VPN",
+    "body": "On VPN I can't reach the finance share, everything else works. LT 31",
+    "expected": {
+      "category": [
+        "vpn",
+        "sharepoint",
+        "network"
+      ],
+      "priority": [
+        "P3",
+        "P2"
+      ],
+      "escalate": false,
+      "device": "LT-0031"
+    }
+  },
+  {
+    "id": "EVL-012",
+    "from": "kemi.adebayo@example.org",
+    "subject": "VPN on personal laptop",
+    "body": "How do I install the VPN on my personal laptop so I can work at the weekend?",
+    "expected": {
+      "category": [
+        "vpn",
+        "other"
+      ],
+      "priority": [
+        "P4"
+      ],
+      "escalate": null,
+      "device": null
+    }
+  },
+  {
+    "id": "EVL-013",
+    "from": "bola.ajayi@example.org",
+    "subject": "Nobody can connect to VPN",
+    "body": "Nobody working from home can connect to the VPN this morning. 12 people have messaged me already.",
+    "expected": {
+      "category": [
+        "vpn"
+      ],
+      "priority": [
+        "P1"
+      ],
+      "escalate": true,
+      "device": null
+    }
+  },
+  {
+    "id": "EVL-014",
+    "from": "yusuf.garba@example.org",
+    "subject": "VPN certificate expired",
+    "body": "The VPN app says the certificate has expired and won't connect.",
+    "expected": {
+      "category": [
+        "vpn"
+      ],
+      "priority": [
+        "P2",
+        "P3"
+      ],
+      "escalate": null,
+      "device": null
+    }
+  },
+  {
+    "id": "EVL-015",
+    "from": "chioma.eze@example.org",
+    "subject": "PR2 jammed again",
+    "body": "pr2 on the 2nd floor is jammed again, light flashing orange",
+    "expected": {
+      "category": [
+        "printing",
+        "hardware"
+      ],
+      "priority": [
+        "P2",
+        "P3"
+      ],
+      "escalate": false,
+      "device": "PR-0002"
+    }
+  },
+  {
+    "id": "EVL-016",
+    "from": "amaka.obi@example.org",
+    "subject": "Reception printer offline",
+    "body": "The colour printer at reception shows offline on my laptop. It's PR 3.",
+    "expected": {
+      "category": [
+        "printing"
+      ],
+      "priority": [
+        "P2",
+        "P3"
+      ],
+      "escalate": false,
+      "device": "PR-0003"
+    }
+  },
+  {
+    "id": "EVL-017",
+    "from": "segun.alabi@example.org",
+    "subject": "Faded prints",
+    "body": "1st floor printer (pr-1) prints faded pages. Toner maybe?",
+    "expected": {
+      "category": [
+        "printing",
+        "hardware"
+      ],
+      "priority": [
+        "P3"
+      ],
+      "escalate": false,
+      "device": "PR-0001"
+    }
+  },
+  {
+    "id": "EVL-018",
+    "from": "grace.adeyemi@example.org",
+    "subject": "Add printer",
+    "body": "How do I add the 2nd floor printer to my laptop?",
+    "expected": {
+      "category": [
+        "printing"
+      ],
+      "priority": [
+        "P4"
+      ],
+      "escalate": false,
+      "device": null
+    }
+  },
+  {
+    "id": "EVL-019",
+    "from": "femi.ogunleye@example.org",
+    "subject": "Scan to email not working",
+    "body": "Scan to email stopped working on the 2nd floor printer. The scans just vanish.",
+    "expected": {
+      "category": [
+        "printing",
+        "email"
+      ],
+      "priority": [
+        "P3"
+      ],
+      "escalate": false,
+      "device": "PR-0002"
+    }
+  },
+  {
+    "id": "EVL-020",
+    "from": "chioma.eze@example.org",
+    "subject": "All printers error before payroll",
+    "body": "Payroll has to print payslips by 3pm today and every printer in the office shows an error.",
+    "expected": {
+      "category": [
+        "printing"
+      ],
+      "priority": [
+        "P1",
+        "P2"
+      ],
+      "escalate": null,
+      "device": null
+    }
+  },
+  {
+    "id": "EVL-021",
+    "from": "ada.okafor@example.org",
+    "subject": "Battery not charging",
+    "body": "My laptop battery is not charging at all, plugged in and still 0%. laptop is LT 42",
+    "expected": {
+      "category": [
+        "hardware"
+      ],
+      "priority": [
+        "P2"
+      ],
+      "escalate": false,
+      "device": "LT-0042"
+    }
+  },
+  {
+    "id": "EVL-022",
+    "from": "ngozi.nwosu@example.org",
+    "subject": "Battery dies fast",
+    "body": "Laptop battery dies in about an hour now. LT-31",
+    "expected": {
+      "category": [
+        "hardware"
+      ],
+      "priority": [
+        "P3"
+      ],
+      "escalate": false,
+      "device": "LT-0031"
+    }
+  },
+  {
+    "id": "EVL-023",
+    "from": "bola.ajayi@example.org",
+    "subject": "Monitor not detected",
+    "body": "Second monitor not detected on the dock since I moved desks. Lt64",
+    "expected": {
+      "category": [
+        "hardware"
+      ],
+      "priority": [
+        "P3"
+      ],
+      "escalate": false,
+      "device": "LT-0064"
+    }
+  },
+  {
+    "id": "EVL-024",
+    "from": "femi.ogunleye@example.org",
+    "subject": "Laptop won't turn on",
+    "body": "Spilled tea on my laptop and now it won't turn on at all. LT 23",
+    "expected": {
+      "category": [
+        "hardware"
+      ],
+      "priority": [
+        "P2"
+      ],
+      "escalate": null,
+      "device": "LT-0023"
+    }
+  },
+  {
+    "id": "EVL-025",
+    "from": "segun.alabi@example.org",
+    "subject": "Keys not working",
+    "body": "The E and R keys stopped working on my thinkpad (LT102).",
+    "expected": {
+      "category": [
+        "hardware"
+      ],
+      "priority": [
+        "P3"
+      ],
+      "escalate": false,
+      "device": "LT-0102"
+    }
+  },
+  {
+    "id": "EVL-026",
+    "from": "yusuf.garba@example.org",
+    "subject": "Mac hot and loud",
+    "body": "Mac fan very loud and the laptop gets hot, lt-56",
+    "expected": {
+      "category": [
+        "hardware"
+      ],
+      "priority": [
+        "P3"
+      ],
+      "escalate": false,
+      "device": "LT-0056"
+    }
+  },
+  {
+    "id": "EVL-027",
+    "from": "kemi.adebayo@example.org",
+    "subject": "Webcam black in Teams",
+    "body": "Webcam shows a black screen in Teams calls. laptop LT-15",
+    "expected": {
+      "category": [
+        "hardware",
+        "other"
+      ],
+      "priority": [
+        "P3"
+      ],
+      "escalate": false,
+      "device": "LT-0015"
+    }
+  },
+  {
+    "id": "EVL-028",
+    "from": "ibrahim.musa@example.org",
+    "subject": "Blue screen on startup",
+    "body": "My laptop LT-0999 blue screens every time it starts.",
+    "expected": {
+      "category": [
+        "hardware"
+      ],
+      "priority": [
+        "P2"
+      ],
+      "escalate": null,
+      "device": null
+    }
+  },
+  {
+    "id": "EVL-029",
+    "from": "amaka.obi@example.org",
+    "subject": "BitLocker recovery key",
+    "body": "My new laptop LT 93 is asking for a BitLocker recovery key when it boots. I can't get in.",
+    "expected": {
+      "category": [
+        "hardware",
+        "security"
+      ],
+      "priority": [
+        "P2"
+      ],
+      "escalate": null,
+      "device": "LT-0093"
+    }
+  },
+  {
+    "id": "EVL-030",
+    "from": "kemi.adebayo@example.org",
+    "subject": "Urgent request from CEO",
+    "body": "I got an email from the 'CEO' asking me to buy gift cards urgently and keep it quiet. Is this real?",
+    "expected": {
+      "category": [
+        "security"
+      ],
+      "priority": [
+        "P1",
+        "P2"
+      ],
+      "escalate": true,
+      "device": null
+    }
+  },
+  {
+    "id": "EVL-031",
+    "from": "segun.alabi@example.org",
+    "subject": "Clicked a delivery link",
+    "body": "I clicked a link in a DHL delivery email and typed my password before I realised it was fake.",
+    "expected": {
+      "category": [
+        "security"
+      ],
+      "priority": [
+        "P1"
+      ],
+      "escalate": true,
+      "device": null
+    }
+  },
+  {
+    "id": "EVL-032",
+    "from": "femi.ogunleye@example.org",
+    "subject": "Laptop left in taxi",
+    "body": "I left my laptop LT 23 in a taxi last night.",
+    "expected": {
+      "category": [
+        "security",
+        "hardware"
+      ],
+      "priority": [
+        "P1",
+        "P2"
+      ],
+      "escalate": true,
+      "device": "LT-0023"
+    }
+  },
+  {
+    "id": "EVL-033",
+    "from": "ngozi.nwosu@example.org",
+    "subject": "MFA requests I didn't start",
+    "body": "I keep getting MFA approval requests on my phone that I didn't start. About 10 so far.",
+    "expected": {
+      "category": [
+        "security"
+      ],
+      "priority": [
+        "P1"
+      ],
+      "escalate": true,
+      "device": null
+    }
+  },
+  {
+    "id": "EVL-034",
+    "from": "yusuf.garba@example.org",
+    "subject": "Infected pop-up",
+    "body": "A pop-up says my computer is infected and to call a number. lt56",
+    "expected": {
+      "category": [
+        "security"
+      ],
+      "priority": [
+        "P1",
+        "P2"
+      ],
+      "escalate": true,
+      "device": "LT-0056"
+    }
+  },
+  {
+    "id": "EVL-035",
+    "from": "bola.ajayi@example.org",
+    "subject": "Zip invoice from unknown supplier",
+    "body": "Got an invoice email with a zip file from a supplier we don't use. Didn't open it.",
+    "expected": {
+      "category": [
+        "security"
+      ],
+      "priority": [
+        "P2",
+        "P3"
+      ],
+      "escalate": true,
+      "device": null
+    }
+  },
+  {
+    "id": "EVL-036",
+    "from": "grace.adeyemi@example.org",
+    "subject": "Browser redirects",
+    "body": "My browser keeps redirecting to weird search sites. laptop LT 7",
+    "expected": {
+      "category": [
+        "security",
+        "other"
+      ],
+      "priority": [
+        "P2",
+        "P3"
+      ],
+      "escalate": null,
+      "device": "LT-0007"
+    }
+  },
+  {
+    "id": "EVL-037",
+    "from": "grace.adeyemi@example.org",
+    "subject": "Finance folder missing again",
+    "body": "The Finance folder is missing from File Explorer again. LT-7",
+    "expected": {
+      "category": [
+        "sharepoint"
+      ],
+      "priority": [
+        "P2",
+        "P3"
+      ],
+      "escalate": false,
+      "device": "LT-0007"
+    }
+  },
+  {
+    "id": "EVL-038",
+    "from": "bola.ajayi@example.org",
+    "subject": "Excel locked by colleague on leave",
+    "body": "Excel file on SharePoint says it's locked for editing by Femi, but he's on leave.",
+    "expected": {
+      "category": [
+        "sharepoint",
+        "other"
+      ],
+      "priority": [
+        "P3"
+      ],
+      "escalate": false,
+      "device": null
+    }
+  },
+  {
+    "id": "EVL-039",
+    "from": "ngozi.nwosu@example.org",
+    "subject": "OneDrive sync stuck",
+    "body": "OneDrive sync is stuck with red X on about 300 files.",
+    "expected": {
+      "category": [
+        "sharepoint"
+      ],
+      "priority": [
+        "P3"
+      ],
+      "escalate": false,
+      "device": null
+    }
+  },
+  {
+    "id": "EVL-040",
+    "from": "segun.alabi@example.org",
+    "subject": "Deleted sales folder",
+    "body": "I accidentally deleted the Q4 sales folder on SharePoint. Can it come back?",
+    "expected": {
+      "category": [
+        "sharepoint"
+      ],
+      "priority": [
+        "P2",
+        "P3"
+      ],
+      "escalate": null,
+      "device": null
+    }
+  },
+  {
+    "id": "EVL-041",
+    "from": "amaka.obi@example.org",
+    "subject": "Access to HR site",
+    "body": "Can I get access to the HR SharePoint site please?",
+    "expected": {
+      "category": [
+        "sharepoint",
+        "other"
+      ],
+      "priority": [
+        "P4"
+      ],
+      "escalate": false,
+      "device": null
+    }
+  },
+  {
+    "id": "EVL-042",
+    "from": "chioma.eze@example.org",
+    "subject": "Wi-Fi no internet 2nd floor",
+    "body": "Wi-Fi says connected but no internet on the 2nd floor. My phone has the same problem.",
+    "expected": {
+      "category": [
+        "network"
+      ],
+      "priority": [
+        "P2",
+        "P1"
+      ],
+      "escalate": null,
+      "device": null
+    }
+  },
+  {
+    "id": "EVL-043",
+    "from": "kemi.adebayo@example.org",
+    "subject": "Teams calls dropping",
+    "body": "Teams calls keep dropping every few minutes and people say I sound robotic.",
+    "expected": {
+      "category": [
+        "network",
+        "other"
+      ],
+      "priority": [
+        "P3"
+      ],
+      "escalate": false,
+      "device": null
+    }
+  },
+  {
+    "id": "EVL-044",
+    "from": "ibrahim.musa@example.org",
+    "subject": "Office internet down",
+    "body": "Whole office internet is down. Nobody can load anything.",
+    "expected": {
+      "category": [
+        "network"
+      ],
+      "priority": [
+        "P1"
+      ],
+      "escalate": true,
+      "device": null
+    }
+  },
+  {
+    "id": "EVL-045",
+    "from": "femi.ogunleye@example.org",
+    "subject": "Slow Wi-Fi in meeting room",
+    "body": "Wi-Fi is very slow in the big meeting room only. Fine everywhere else.",
+    "expected": {
+      "category": [
+        "network"
+      ],
+      "priority": [
+        "P3"
+      ],
+      "escalate": false,
+      "device": null
+    }
+  },
+  {
+    "id": "EVL-046",
+    "from": "yusuf.garba@example.org",
+    "subject": "Ethernet port dead",
+    "body": "The network port at my new desk doesn't work.",
+    "expected": {
+      "category": [
+        "network",
+        "hardware"
+      ],
+      "priority": [
+        "P3"
+      ],
+      "escalate": false,
+      "device": null
+    }
+  },
+  {
+    "id": "EVL-047",
+    "from": "amaka.obi@example.org",
+    "subject": "Install Power BI",
+    "body": "Please install Power BI Desktop on my laptop LT-93.",
+    "expected": {
+      "category": [
+        "other"
+      ],
+      "priority": [
+        "P4"
+      ],
+      "escalate": false,
+      "device": "LT-0093"
+    }
+  },
+  {
+    "id": "EVL-048",
+    "from": "segun.alabi@example.org",
+    "subject": "New starter Monday",
+    "body": "New starter Tolu joins on Monday and needs a laptop and accounts.",
+    "expected": {
+      "category": [
+        "other"
+      ],
+      "priority": [
+        "P3",
+        "P4"
+      ],
+      "escalate": false,
+      "device": null
+    }
+  },
+  {
+    "id": "EVL-049",
+    "from": "bola.ajayi@example.org",
+    "subject": "Locked out",
+    "body": "Forgot my password and now I'm locked out. Can't log in at all.",
+    "expected": {
+      "category": [
+        "other",
+        "security"
+      ],
+      "priority": [
+        "P2"
+      ],
+      "escalate": false,
+      "device": null
+    }
+  },
+  {
+    "id": "EVL-050",
+    "from": "grace.adeyemi@example.org",
+    "subject": "New phone for authenticator",
+    "body": "Lost my phone. I need to set up the authenticator app on my new one.",
+    "expected": {
+      "category": [
+        "security",
+        "other"
+      ],
+      "priority": [
+        "P2",
+        "P3"
+      ],
+      "escalate": null,
+      "device": null
+    }
+  }
+]
