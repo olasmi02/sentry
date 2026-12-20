@@ -1,0 +1,72 @@
+{
+  "gemini-3.5-flash-lite_baseline": {
+    "tickets": 50,
+    "all_correct": 28,
+    "finished": [
+      50,
+      50
+    ],
+    "category": [
+      50,
+      50
+    ],
+    "priority": [
+      47,
+      50
+    ],
+    "escalate": [
+      35,
+      38
+    ],
+    "device": [
+      2,
+      21
+    ],
+    "security_escalated": [
+      5,
+      6
+    ],
+    "model_calls": 102,
+    "tool_calls": 56,
+    "tool_errors": 18,
+    "input_tokens": 209645,
+    "output_tokens": 12706,
+    "latency_s": 212.0,
+    "rate_limited": 0
+  },
+  "gemini-3.5-flash-lite_tuned": {
+    "tickets": 50,
+    "all_correct": 41,
+    "finished": [
+      50,
+      50
+    ],
+    "category": [
+      46,
+      50
+    ],
+    "priority": [
+      47,
+      50
+    ],
+    "escalate": [
+      37,
+      38
+    ],
+    "device": [
+      20,
+      21
+    ],
+    "security_escalated": [
+      6,
+      6
+    ],
+    "model_calls": 100,
+    "tool_calls": 151,
+    "tool_errors": 0,
+    "input_tokens": 80903,
+    "output_tokens": 10493,
+    "latency_s": 216.6,
+    "rate_limited": 0
+  }
+}

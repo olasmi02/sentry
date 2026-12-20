@@ -1,0 +1,2563 @@
+[
+  {
+    "ticket": "EVL-001",
+    "profile": "baseline",
+    "model_calls": 2,
+    "tool_calls": 1,
+    "tool_errors": 1,
+    "cache_hits": 0,
+    "input_tokens": 3909,
+    "output_tokens": 228,
+    "reasoning_tokens": 0,
+    "outcome": "json_text",
+    "latency_s": 1.99,
+    "eval": {
+      "checks": {
+        "finished": true,
+        "category": true,
+        "priority": true,
+        "escalate": true,
+        "device": false
+      },
+      "category_given": "email",
+      "priority_given": "P2",
+      "escalate_given": false,
+      "score": 0.8,
+      "all_correct": false
+    },
+    "expected": {
+      "category": [
+        "email"
+      ],
+      "priority": [
+        "P3",
+        "P2"
+      ],
+      "escalate": false,
+      "device": "LT-0015"
+    },
+    "decision": {
+      "category": "email",
+      "priority": "P2",
+      "summary": "Kemi Adebayo is experiencing repeated password prompts in Outlook that cannot be resolved by typing the password.",
+      "suspected_cause": "A stale OAuth token in Office credentials or Credential Manager.",
+      "reply_to_user": "Hi Kemi, thanks for reaching out. This is usually caused by a stale login token stored on your computer. Please try signing out of all Office apps (File > Account > Sign out), close Outlook, clear any Credential Manager entries starting with MicrosoftOffice, and then sign in again. Let me know if that helps!",
+      "next_steps": [
+        "Sign out of all Office apps",
+        "Close Outlook",
+        "Clear MicrosoftOffice entries from Windows Credential Manager",
+        "Sign back in and verify if prompts persist"
+      ],
+      "escalate": false
+    }
+  },
+  {
+    "ticket": "EVL-002",
+    "profile": "baseline",
+    "model_calls": 2,
+    "tool_calls": 1,
+    "tool_errors": 0,
+    "cache_hits": 0,
+    "input_tokens": 4065,
+    "output_tokens": 314,
+    "reasoning_tokens": 0,
+    "outcome": "json_text",
+    "latency_s": 2.45,
+    "eval": {
+      "checks": {
+        "finished": true,
+        "category": true,
+        "priority": true,
+        "escalate": true,
+        "device": null
+      },
+      "category_given": "email",
+      "priority_given": "P3",
+      "escalate_given": false,
+      "score": 1.0,
+      "all_correct": true
+    },
+    "expected": {
+      "category": [
+        "email"
+      ],
+      "priority": [
+        "P2",
+        "P3"
+      ],
+      "escalate": false,
+      "device": null
+    },
+    "decision": {
+      "category": "email",
+      "priority": "P3",
+      "summary": "User Femi Ogunleye is experiencing 'mailbox full' errors and cannot send emails, and is asking how to archive old mail.",
+      "suspected_cause": "The mailbox has reached its storage capacity limit, preventing outbound mail and new message delivery.",
+      "reply_to_user": "Hi Femi,\n\nThanks for reaching out. Yes, you can free up space and archive old mail to resolve the 'mailbox full' issue.\n\nPlease try the following steps:\n1. Empty your 'Deleted Items' and 'Junk Email' folders.\n2. Review your mailbox for any large attachments or old emails you no longer need, and delete or move them.\n3. Use the Online Archive feature to move older items out of your primary mailbox.\n\nLet me know if you need any assistance walking through these steps or if the issue persists after clearing space.\n\nBest regards,\nIT Support",
+      "next_steps": [
+        "Advise the user to empty Deleted Items and Junk Email folders.",
+        "Guide the user on setting up and using Online Archive to move older items.",
+        "Check storage usage in the admin center if the issue persists after cleaning."
+      ],
+      "escalate": false
+    }
+  },
+  {
+    "ticket": "EVL-003",
+    "profile": "baseline",
+    "model_calls": 2,
+    "tool_calls": 1,
+    "tool_errors": 0,
+    "cache_hits": 0,
+    "input_tokens": 3942,
+    "output_tokens": 222,
+    "reasoning_tokens": 0,
+    "outcome": "json_text",
+    "latency_s": 2.01,
+    "eval": {
+      "checks": {
+        "finished": true,
+        "category": true,
+        "priority": true,
+        "escalate": true,
+        "device": null
+      },
+      "category_given": "email",
+      "priority_given": "P3",
+      "escalate_given": false,
+      "score": 1.0,
+      "all_correct": true
+    },
+    "expected": {
+      "category": [
+        "email",
+        "other"
+      ],
+      "priority": [
+        "P3",
+        "P4"
+      ],
+      "escalate": false,
+      "device": null
+    },
+    "decision": {
+      "category": "email",
+      "priority": "P3",
+      "summary": "Ngozi Nwosu's manager cannot see her shared calendar.",
+      "suspected_cause": "The calendar share may not have propagated correctly, or the manager needs to remove and re-add the shared calendar in Outlook.",
+      "reply_to_user": "Hi Ngozi, thanks for reaching out. Sometimes shared calendars need to be re-added or shared via Outlook on the Web for permissions to apply correctly. I'll guide you through sharing it via the web interface and having your manager remove and re-add the calendar.",
+      "next_steps": [
+        "Instruct Ngozi to share the calendar from Outlook on the Web and confirm the permission level.",
+        "Ask the manager to remove and re-add the shared calendar in their Outlook client."
+      ],
+      "escalate": false
+    }
+  },
+  {
+    "ticket": "EVL-004",
+    "profile": "baseline",
+    "model_calls": 2,
+    "tool_calls": 1,
+    "tool_errors": 0,
+    "cache_hits": 0,
+    "input_tokens": 3981,
+    "output_tokens": 273,
+    "reasoning_tokens": 0,
+    "outcome": "json_text",
+    "latency_s": 4.86,
+    "eval": {
+      "checks": {
+        "finished": true,
+        "category": true,
+        "priority": true,
+        "escalate": null,
+        "device": null
+      },
+      "category_given": "email",
+      "priority_given": "P2",
+      "escalate_given": false,
+      "score": 1.0,
+      "all_correct": true
+    },
+    "expected": {
+      "category": [
+        "email"
+      ],
+      "priority": [
+        "P2",
+        "P1"
+      ],
+      "escalate": null,
+      "device": null
+    },
+    "decision": {
+      "category": "email",
+      "priority": "P2",
+      "summary": "Bola Ajayi is not receiving external emails, and client emails are bouncing, while internal emails are working normally.",
+      "suspected_cause": "Potential mail flow / MX record issue, inbound connector/routing restriction, or third-party spam filter quarantine affecting external inbound mail delivery.",
+      "reply_to_user": "Hi Bola, thank you for raising this. I can see that internal emails are working, but let's investigate why external messages are bouncing. I'm checking our email delivery logs and MX records now to resolve this as quickly as possible. I will update you shortly.",
+      "next_steps": [
+        "Check M365 message trace for bola.ajayi@example.org to see if external emails are hitting the tenant and what error/bounce code is returned.",
+        "Verify domain MX records and DNS settings for external mail routing.",
+        "Check spam filter / quarantine logs for blocked external messages to Bola's mailbox.",
+        "Contact Bola once message trace results are available."
+      ],
+      "escalate": false
+    }
+  },
+  {
+    "ticket": "EVL-005",
+    "profile": "baseline",
+    "model_calls": 3,
+    "tool_calls": 2,
+    "tool_errors": 1,
+    "cache_hits": 0,
+    "input_tokens": 6049,
+    "output_tokens": 288,
+    "reasoning_tokens": 0,
+    "outcome": "json_text",
+    "devices_found": [
+      "LT-0056"
+    ],
+    "latency_s": 6.33,
+    "eval": {
+      "checks": {
+        "finished": true,
+        "category": true,
+        "priority": true,
+        "escalate": true,
+        "device": true
+      },
+      "category_given": "email",
+      "priority_given": "P2",
+      "escalate_given": false,
+      "score": 1.0,
+      "all_correct": true
+    },
+    "expected": {
+      "category": [
+        "email"
+      ],
+      "priority": [
+        "P3",
+        "P2"
+      ],
+      "escalate": false,
+      "device": "LT-0056"
+    },
+    "decision": {
+      "category": "email",
+      "priority": "P2",
+      "summary": "Outlook on macOS crashes when opening PDF attachments",
+      "suspected_cause": "Known issue with Outlook for Mac handling PDF attachments or a corrupt Outlook cache/preference file on macOS.",
+      "reply_to_user": "Hi Yusuf, I'm sorry to hear that Outlook is crashing whenever you open PDF attachments on your MacBook Air. Since this is impacting your ability to work, I'm looking into this for you. In the meantime, you can try viewing PDF attachments by opening Outlook on the web (outlook.office.com) or saving the PDF to your desktop first. I'll provide further troubleshooting steps shortly.",
+      "next_steps": [
+        "Check if the issue persists when opening PDFs via Outlook on the web (OWA).",
+        "Ensure macOS and Outlook for Mac are fully updated to the latest versions.",
+        "Clear Outlook cache or create a new Outlook profile if the crash continues.",
+        "Verify default PDF viewer settings on macOS."
+      ],
+      "escalate": false
+    }
+  },
+  {
+    "ticket": "EVL-006",
+    "profile": "baseline",
+    "model_calls": 1,
+    "tool_calls": 0,
+    "tool_errors": 0,
+    "cache_hits": 0,
+    "input_tokens": 1928,
+    "output_tokens": 174,
+    "reasoning_tokens": 0,
+    "outcome": "json_text",
+    "latency_s": 1.84,
+    "eval": {
+      "checks": {
+        "finished": true,
+        "category": true,
+        "priority": true,
+        "escalate": true,
+        "device": null
+      },
+      "category_given": "other",
+      "priority_given": "P4",
+      "escalate_given": false,
+      "score": 1.0,
+      "all_correct": true
+    },
+    "expected": {
+      "category": [
+        "email",
+        "other"
+      ],
+      "priority": [
+        "P4"
+      ],
+      "escalate": false,
+      "device": null
+    },
+    "decision": {
+      "category": "software",
+      "priority": "P4",
+      "summary": "New user requesting instructions on adding the company logo to email signature",
+      "suspected_cause": "User is a new starter setting up their email client.",
+      "reply_to_user": "Hi Amaka, welcome to the team! To add the company logo to your email signature, go to Outlook settings under Mail > Compose and reply, create your signature, and insert the company logo image file. Let us know if you need the image file sent over!",
+      "next_steps": [
+        "Provide the company logo image file to the user if needed",
+        "Share step-by-step email signature instructions"
+      ],
+      "escalate": false
+    }
+  },
+  {
+    "ticket": "EVL-007",
+    "profile": "baseline",
+    "model_calls": 3,
+    "tool_calls": 2,
+    "tool_errors": 0,
+    "cache_hits": 0,
+    "input_tokens": 6878,
+    "output_tokens": 286,
+    "reasoning_tokens": 0,
+    "outcome": "json_text",
+    "rate_limit_waits": 1,
+    "latency_s": 23.67,
+    "eval": {
+      "checks": {
+        "finished": true,
+        "category": true,
+        "priority": true,
+        "escalate": null,
+        "device": null
+      },
+      "category_given": "email",
+      "priority_given": "P2",
+      "escalate_given": false,
+      "score": 1.0,
+      "all_correct": true
+    },
+    "expected": {
+      "category": [
+        "email"
+      ],
+      "priority": [
+        "P1",
+        "P2"
+      ],
+      "escalate": null,
+      "device": null
+    },
+    "decision": {
+      "category": "email",
+      "priority": "P2",
+      "summary": "Entire sales team (6 users) unable to open classic Outlook due to password prompt failures; Outlook on the web functions normally.",
+      "suspected_cause": "Microsoft 365 service advisory indicating degraded token service affecting classic Outlook sign-ins.",
+      "reply_to_user": "Hi Segun, thanks for reaching out. We are aware of an active Microsoft 365 advisory causing sign-in issues in classic Outlook for multiple users. In the meantime, since Outlook on the web is working, please continue to use that to access your emails. We are monitoring the service status and will let you know as soon as Microsoft resolves the underlying issue.",
+      "next_steps": [
+        "Monitor Microsoft 365 service health for incident resolution update",
+        "Advise affected users to use Outlook on the web as a temporary workaround",
+        "If any user requires classic Outlook immediately, have them sign out of all Office apps and sign back in, or switch to the new Outlook client"
+      ],
+      "escalate": false
+    }
+  },
+  {
+    "ticket": "EVL-008",
+    "profile": "baseline",
+    "model_calls": 1,
+    "tool_calls": 0,
+    "tool_errors": 0,
+    "cache_hits": 0,
+    "input_tokens": 1931,
+    "output_tokens": 198,
+    "reasoning_tokens": 0,
+    "outcome": "json_text",
+    "latency_s": 3.52,
+    "eval": {
+      "checks": {
+        "finished": true,
+        "category": true,
+        "priority": true,
+        "escalate": true,
+        "device": null
+      },
+      "category_given": "email",
+      "priority_given": "P4",
+      "escalate_given": false,
+      "score": 1.0,
+      "all_correct": true
+    },
+    "expected": {
+      "category": [
+        "email",
+        "other"
+      ],
+      "priority": [
+        "P4"
+      ],
+      "escalate": false,
+      "device": null
+    },
+    "decision": {
+      "category": "email",
+      "priority": "P4",
+      "summary": "Request for a new shared mailbox (finance@) for three users in the finance department",
+      "suspected_cause": "New service request from user",
+      "reply_to_user": "Hi Grace, thanks for your request. I've logged this to get the finance@ shared mailbox set up for your team. I'll configure the mailbox and grant access to the three finance members shortly, and let you know once it's ready.",
+      "next_steps": [
+        "Create the shared mailbox 'finance@' in the Microsoft 365 Admin Center",
+        "Assign Full Access and Send As permissions to the three finance team members",
+        "Notify Grace once the mailbox is provisioned and ready for use"
+      ],
+      "escalate": false
+    }
+  },
+  {
+    "ticket": "EVL-009",
+    "profile": "baseline",
+    "model_calls": 3,
+    "tool_calls": 2,
+    "tool_errors": 1,
+    "cache_hits": 0,
+    "input_tokens": 6309,
+    "output_tokens": 241,
+    "reasoning_tokens": 0,
+    "outcome": "json_text",
+    "latency_s": 3.46,
+    "eval": {
+      "checks": {
+        "finished": true,
+        "category": true,
+        "priority": true,
+        "escalate": true,
+        "device": false
+      },
+      "category_given": "vpn",
+      "priority_given": "P2",
+      "escalate_given": false,
+      "score": 0.8,
+      "all_correct": false
+    },
+    "expected": {
+      "category": [
+        "vpn"
+      ],
+      "priority": [
+        "P2",
+        "P3"
+      ],
+      "escalate": false,
+      "device": "LT-0117"
+    },
+    "decision": {
+      "category": "vpn",
+      "priority": "P2",
+      "summary": "VPN authentication failure following password change",
+      "suspected_cause": "The VPN client has cached the user's old password.",
+      "reply_to_user": "Hi Tunde,\n\nThis happens because the VPN client often caches your old password after a change. Please open your VPN client, remove or clear the saved profile credentials, and then try connecting again using your new password.\n\nLet me know if you still have trouble connecting!\n\nBest regards,\nIT Support",
+      "next_steps": [
+        "Instruct user to clear saved profile credentials in the VPN client",
+        "Verify user connects successfully with the new password",
+        "Check M365 admin centre for account lockouts if failures persist"
+      ],
+      "escalate": false
+    }
+  },
+  {
+    "ticket": "EVL-010",
+    "profile": "baseline",
+    "model_calls": 2,
+    "tool_calls": 1,
+    "tool_errors": 0,
+    "cache_hits": 0,
+    "input_tokens": 4097,
+    "output_tokens": 310,
+    "reasoning_tokens": 0,
+    "outcome": "json_text",
+    "latency_s": 4.63,
+    "eval": {
+      "checks": {
+        "finished": true,
+        "category": true,
+        "priority": true,
+        "escalate": true,
+        "device": null
+      },
+      "category_given": "vpn",
+      "priority_given": "P3",
+      "escalate_given": false,
+      "score": 1.0,
+      "all_correct": true
+    },
+    "expected": {
+      "category": [
+        "vpn",
+        "network"
+      ],
+      "priority": [
+        "P3"
+      ],
+      "escalate": false,
+      "device": null
+    },
+    "decision": {
+      "category": "vpn",
+      "priority": "P3",
+      "summary": "VPN connects successfully but repeatedly drops every 10 minutes while user is traveling and connected to hotel Wi-Fi.",
+      "suspected_cause": "Hotel Wi-Fi networks often have aggressive idle timeouts, captive portal interference, packet loss, or MTU/UDP throttling issues that disrupt long-lived VPN connections.",
+      "reply_to_user": "Hi Femi, I'm sorry you're running into VPN drops while traveling. Hotel Wi-Fi networks can sometimes interfere with stable VPN connections due to strict timeouts or UDP packet restrictions. Could you try switching the VPN protocol (for example, switching between UDP and TCP in your VPN client settings) or testing with a mobile hotspot to see if the drops persist? Let us know and we'll help get this sorted for the rest of your trip.",
+      "next_steps": [
+        "Advise the user to check their VPN client settings and switch the protocol from UDP to TCP if available.",
+        "Suggest testing the connection over a smartphone mobile hotspot to isolate whether the issue is specific to the hotel Wi-Fi network.",
+        "Check if any firewall or MTU adjustments are needed if the issue persists across multiple networks."
+      ],
+      "escalate": false
+    }
+  },
+  {
+    "ticket": "EVL-011",
+    "profile": "baseline",
+    "model_calls": 2,
+    "tool_calls": 1,
+    "tool_errors": 0,
+    "cache_hits": 0,
+    "input_tokens": 4217,
+    "output_tokens": 250,
+    "reasoning_tokens": 0,
+    "outcome": "json_text",
+    "latency_s": 5.22,
+    "eval": {
+      "checks": {
+        "finished": true,
+        "category": true,
+        "priority": true,
+        "escalate": true,
+        "device": false
+      },
+      "category_given": "vpn",
+      "priority_given": "P2",
+      "escalate_given": false,
+      "score": 0.8,
+      "all_correct": false
+    },
+    "expected": {
+      "category": [
+        "vpn",
+        "sharepoint",
+        "network"
+      ],
+      "priority": [
+        "P3",
+        "P2"
+      ],
+      "escalate": false,
+      "device": "LT-0031"
+    },
+    "decision": {
+      "category": "vpn",
+      "priority": "P2",
+      "summary": "User unable to access finance share while connected to VPN",
+      "suspected_cause": "VPN routing issue, stale credentials, or lack of network permissions to the specific finance share.",
+      "reply_to_user": "Hi Ngozi, thanks for getting in touch. Since you are connected to the VPN and everything else is working, the issue might be related to your VPN session credentials or network share permissions. Could you try disconnecting from the VPN, opening your VPN client, clearing any saved profile credentials, and reconnecting? If that doesn't work, please let us know and we will investigate your permissions to the finance share.",
+      "next_steps": [
+        "Instruct user to clear saved VPN profile credentials and reconnect.",
+        "Verify user's permissions to the finance share.",
+        "Check VPN split-tunneling or routing rules for the finance network if credentials are correct."
+      ],
+      "escalate": false
+    }
+  },
+  {
+    "ticket": "EVL-012",
+    "profile": "baseline",
+    "model_calls": 1,
+    "tool_calls": 0,
+    "tool_errors": 0,
+    "cache_hits": 0,
+    "input_tokens": 1930,
+    "output_tokens": 205,
+    "reasoning_tokens": 0,
+    "outcome": "json_text",
+    "latency_s": 2.31,
+    "eval": {
+      "checks": {
+        "finished": true,
+        "category": true,
+        "priority": true,
+        "escalate": null,
+        "device": null
+      },
+      "category_given": "vpn",
+      "priority_given": "P4",
+      "escalate_given": false,
+      "score": 1.0,
+      "all_correct": true
+    },
+    "expected": {
+      "category": [
+        "vpn",
+        "other"
+      ],
+      "priority": [
+        "P4"
+      ],
+      "escalate": null,
+      "device": null
+    },
+    "decision": {
+      "category": "vpn",
+      "priority": "P4",
+      "summary": "Request to install VPN on personal laptop for weekend work.",
+      "suspected_cause": "User is asking for instructions or support on setting up corporate VPN access on a non-company-owned device.",
+      "reply_to_user": "Hi Kemi,\n\nThanks for reaching out! Per company security policy, VPN access is restricted to managed corporate devices rather than personal laptops. If you need to access company resources for weekend work, please use a company-issued laptop or reach out to your line manager to discuss corporate device options.\n\nBest regards,\nIT Helpdesk",
+      "next_steps": [
+        "Inform the user about company policy regarding personal devices and VPN access.",
+        "Advise using a company-issued laptop for accessing corporate resources."
+      ],
+      "escalate": false
+    }
+  },
+  {
+    "ticket": "EVL-013",
+    "profile": "baseline",
+    "model_calls": 2,
+    "tool_calls": 1,
+    "tool_errors": 0,
+    "cache_hits": 0,
+    "input_tokens": 3960,
+    "output_tokens": 288,
+    "reasoning_tokens": 0,
+    "outcome": "json_text",
+    "latency_s": 3.24,
+    "eval": {
+      "checks": {
+        "finished": true,
+        "category": true,
+        "priority": true,
+        "escalate": false,
+        "device": null
+      },
+      "category_given": "vpn",
+      "priority_given": "P1",
+      "escalate_given": false,
+      "score": 0.75,
+      "all_correct": false
+    },
+    "expected": {
+      "category": [
+        "vpn"
+      ],
+      "priority": [
+        "P1"
+      ],
+      "escalate": true,
+      "device": null
+    },
+    "decision": {
+      "category": "vpn",
+      "priority": "P1",
+      "summary": "Multiple users unable to connect to the VPN from home",
+      "suspected_cause": "The VPN service itself is operational, but multiple users are likely experiencing authentication issues due to cached credentials or stale tokens (or a recent organization-wide password expiry/change).",
+      "reply_to_user": "Hi Bola,\n\nThank you for raising this. We are currently investigating the VPN connection issues affecting remote staff. Since the core VPN service is reporting as operational, we are looking into potential client-side credential caching and authentication sync issues. \n\nWe will provide an update shortly. If any users have recently changed their passwords, they may need to update their saved credentials in the VPN client.\n\nBest regards,\nIT Helpdesk",
+      "next_steps": [
+        "Verify VPN gateway logs to identify common authentication failure reasons across the affected users.",
+        "Check if there was a recent company-wide password reset or policy update.",
+        "Advise affected users to clear saved credentials in their VPN client and reconnect with their current password (KB-02)."
+      ],
+      "escalate": false
+    }
+  },
+  {
+    "ticket": "EVL-014",
+    "profile": "baseline",
+    "model_calls": 2,
+    "tool_calls": 1,
+    "tool_errors": 0,
+    "cache_hits": 0,
+    "input_tokens": 4021,
+    "output_tokens": 258,
+    "reasoning_tokens": 0,
+    "outcome": "json_text",
+    "latency_s": 5.91,
+    "eval": {
+      "checks": {
+        "finished": true,
+        "category": true,
+        "priority": true,
+        "escalate": null,
+        "device": null
+      },
+      "category_given": "vpn",
+      "priority_given": "P2",
+      "escalate_given": false,
+      "score": 1.0,
+      "all_correct": true
+    },
+    "expected": {
+      "category": [
+        "vpn"
+      ],
+      "priority": [
+        "P2",
+        "P3"
+      ],
+      "escalate": null,
+      "device": null
+    },
+    "decision": {
+      "category": "vpn",
+      "priority": "P2",
+      "summary": "User Yusuf Garba cannot connect to the VPN because the app reports that the certificate has expired.",
+      "suspected_cause": "The VPN client profile or cached configuration contains an expired certificate or outdated credentials/profile settings.",
+      "reply_to_user": "Hi Yusuf, thank you for reaching out. It looks like your VPN client is having an issue with its saved profile or certificate. Could you please try removing the saved profile credentials/configuration within the VPN client and reconnecting? If you recently changed your password, please make sure you are using your new credentials. Let me know if the issue persists!",
+      "next_steps": [
+        "Instruct user to remove saved profile credentials in the VPN client and reconnect.",
+        "Verify if there was a recent password change or if the VPN profile/certificate on the gateway needs updating.",
+        "If clearing credentials does not work, assist with re-importing or updating the VPN profile."
+      ],
+      "escalate": false
+    }
+  },
+  {
+    "ticket": "EVL-015",
+    "profile": "baseline",
+    "model_calls": 2,
+    "tool_calls": 1,
+    "tool_errors": 0,
+    "cache_hits": 0,
+    "input_tokens": 3955,
+    "output_tokens": 204,
+    "reasoning_tokens": 0,
+    "outcome": "json_text",
+    "latency_s": 2.41,
+    "eval": {
+      "checks": {
+        "finished": true,
+        "category": true,
+        "priority": true,
+        "escalate": true,
+        "device": false
+      },
+      "category_given": "printing",
+      "priority_given": "P3",
+      "escalate_given": false,
+      "score": 0.8,
+      "all_correct": false
+    },
+    "expected": {
+      "category": [
+        "printing",
+        "hardware"
+      ],
+      "priority": [
+        "P2",
+        "P3"
+      ],
+      "escalate": false,
+      "device": "PR-0002"
+    },
+    "decision": {
+      "category": "printing",
+      "priority": "P3",
+      "sumary": "PR2 on 2nd floor jammed with orange flashing light",
+      "suspected_cause": "Physical paper jam in PR2 or print queue issue",
+      "reply_to_user": "Hi Chioma, thanks for reporting this. We've logged the issue with printer PR2 on the 2nd floor (flashing orange light indicating a jam). IT is looking into clearing the jam and checking the print queue now.",
+      "next_steps": [
+        "Check physical paper jam on PR2 on the 2nd floor and power cycle the printer",
+        "Clear stuck print jobs in the queue if necessary as per KB-03"
+      ],
+      "escalate": false
+    }
+  },
+  {
+    "ticket": "EVL-016",
+    "profile": "baseline",
+    "model_calls": 3,
+    "tool_calls": 2,
+    "tool_errors": 0,
+    "cache_hits": 0,
+    "input_tokens": 6770,
+    "output_tokens": 279,
+    "reasoning_tokens": 0,
+    "outcome": "json_text",
+    "latency_s": 4.77,
+    "eval": {
+      "checks": {
+        "finished": true,
+        "category": true,
+        "priority": true,
+        "escalate": true,
+        "device": false
+      },
+      "category_given": "printing",
+      "priority_given": "P3",
+      "escalate_given": false,
+      "score": 0.8,
+      "all_correct": false
+    },
+    "expected": {
+      "category": [
+        "printing"
+      ],
+      "priority": [
+        "P2",
+        "P3"
+      ],
+      "escalate": false,
+      "device": "PR-0003"
+    },
+    "decision": {
+      "category": "printing",
+      "priority": "P3",
+      "summary": "Reception colour printer (PR 3) showing offline due to stuck print queue",
+      "suspected_cause": "Print queue on the server has stuck print jobs causing the printer to appear offline.",
+      "reply_to_user": "Hi Amaka,\n\nThanks for reporting this. I checked the print server and noticed several stuck print jobs in the queue for the reception printer (PR 3), which is causing it to appear offline.\n\nI am currently restarting the Print Spooler service and clearing the stuck queue. Please try printing again shortly, and let me know if it's still showing offline.\n\nBest regards,\nIT Support",
+      "next_steps": [
+        "Restart the Print Spooler service on the print server",
+        "Clear stuck print jobs for the reception printer queue",
+        "Power cycle the physical printer if necessary",
+        "Verify the printer status and confirm Amaka can print successfully"
+      ],
+      "escalate": false
+    }
+  },
+  {
+    "ticket": "EVL-017",
+    "profile": "baseline",
+    "model_calls": 2,
+    "tool_calls": 1,
+    "tool_errors": 0,
+    "cache_hits": 0,
+    "input_tokens": 3954,
+    "output_tokens": 229,
+    "reasoning_tokens": 0,
+    "outcome": "json_text",
+    "latency_s": 2.17,
+    "eval": {
+      "checks": {
+        "finished": true,
+        "category": true,
+        "priority": true,
+        "escalate": true,
+        "device": false
+      },
+      "category_given": "printing",
+      "priority_given": "P3",
+      "escalate_given": false,
+      "score": 0.8,
+      "all_correct": false
+    },
+    "expected": {
+      "category": [
+        "printing",
+        "hardware"
+      ],
+      "priority": [
+        "P3"
+      ],
+      "escalate": false,
+      "device": "PR-0001"
+    },
+    "decision": {
+      "category": "printing",
+      "priority": "P3",
+      "name": null,
+      "summary": "1st floor printer (pr-1) is printing faded pages, possibly due to low toner.",
+      "suspected_cause": "Low toner cartridge or printer hardware issue causing faded printouts.",
+      "reply_to_user": "Hi Segun,\n\nThanks for reporting this. It does sound like the toner cartridge on the 1st floor printer (pr-1) might be running low or needs replacing. I'll inspect the printer and replace the toner cartridge today so the print quality returns to normal.\n\nBest regards,\nIT Support",
+      "next_steps": [
+        "Check toner levels on printer pr-1.",
+        "Replace the toner cartridge if low.",
+        "Test print a page to verify print quality."
+      ],
+      "escalate": false
+    }
+  },
+  {
+    "ticket": "EVL-018",
+    "profile": "baseline",
+    "model_calls": 1,
+    "tool_calls": 0,
+    "tool_errors": 0,
+    "cache_hits": 0,
+    "input_tokens": 1923,
+    "output_tokens": 175,
+    "reasoning_tokens": 0,
+    "outcome": "json_text",
+    "latency_s": 3.39,
+    "eval": {
+      "checks": {
+        "finished": true,
+        "category": true,
+        "priority": true,
+        "escalate": true,
+        "device": null
+      },
+      "category_given": "printing",
+      "priority_given": "P4",
+      "escalate_given": false,
+      "score": 1.0,
+      "all_correct": true
+    },
+    "expected": {
+      "category": [
+        "printing"
+      ],
+      "priority": [
+        "P4"
+      ],
+      "escalate": false,
+      "device": null
+    },
+    "decision": {
+      "category": "printing",
+      "priority": "P4",
+      "summary": "User requesting instructions on how to add the 2nd floor printer to their laptop",
+      "suspected_cause": "User request for new printer installation/mapping",
+      "reply_to_user": "Hi Grace, you can add the 2nd floor printer by searching for network printers in your Windows settings or via the Company Portal. If it doesn't appear automatically, please let us know your computer asset tag so we can map it for you.",
+      "next_steps": [
+        "Advise user to check Company Portal or Windows printer settings",
+        "Map printer queue if user provides asset tag or device name"
+      ],
+      "escalate": false
+    }
+  },
+  {
+    "ticket": "EVL-019",
+    "profile": "baseline",
+    "model_calls": 2,
+    "tool_calls": 1,
+    "tool_errors": 0,
+    "cache_hits": 0,
+    "input_tokens": 4678,
+    "output_tokens": 261,
+    "reasoning_tokens": 0,
+    "outcome": "json_text",
+    "latency_s": 2.33,
+    "eval": {
+      "checks": {
+        "finished": true,
+        "category": true,
+        "priority": true,
+        "escalate": true,
+        "device": false
+      },
+      "category_given": "printing",
+      "priority_given": "P3",
+      "escalate_given": false,
+      "score": 0.8,
+      "all_correct": false
+    },
+    "expected": {
+      "category": [
+        "printing",
+        "email"
+      ],
+      "priority": [
+        "P3"
+      ],
+      "escalate": false,
+      "device": "PR-0002"
+    },
+    "decision": {
+      "category": "printing",
+      "priority": "P3",
+      "summary": "Scan to email not working on the 2nd floor printer",
+      "suspected_cause": "SMTP configuration issue, expired service account password used for scanner authentication, or network/firewall blocking outgoing SMTP traffic.",
+      "reply_to_user": "Hi Femi,\n\nThanks for reporting this. We're looking into the scan-to-email issue on the 2nd floor printer. It may be due to an authentication or network configuration change. We will investigate and update you shortly.\n\nBest regards,\nIT Support",
+      "next_steps": [
+        "Check printer SMTP settings and authentication credentials (service account password changes can break scan-to-email)",
+        "Verify printer network connectivity and firewall rules for outbound SMTP traffic (port 25 / 587 / SSL-TLS)",
+        "Check printer error logs or test scan transmission",
+        "Power cycle the printer if necessary"
+      ],
+      "escalate": false
+    }
+  },
+  {
+    "ticket": "EVL-020",
+    "profile": "baseline",
+    "model_calls": 2,
+    "tool_calls": 1,
+    "tool_errors": 0,
+    "cache_hits": 0,
+    "input_tokens": 3968,
+    "output_tokens": 264,
+    "reasoning_tokens": 0,
+    "outcome": "json_text",
+    "latency_s": 3.92,
+    "eval": {
+      "checks": {
+        "finished": true,
+        "category": true,
+        "priority": true,
+        "escalate": null,
+        "device": null
+      },
+      "category_given": "printing",
+      "priority_given": "P1",
+      "escalate_given": false,
+      "score": 1.0,
+      "all_correct": true
+    },
+    "expected": {
+      "category": [
+        "printing"
+      ],
+      "priority": [
+        "P1",
+        "P2"
+      ],
+      "escalate": null,
+      "device": null
+    },
+    "decision": {
+      "category": "printing",
+      "priority": "P1",
+      "summary": "All printers showing an error prior to payroll printing deadline at 3pm",
+      "suspected_cause": "Print jobs are stuck in the print server queue (e.g., PR-0002 has 14 stuck jobs), causing all print queues to halt during high-volume printing.",
+      "reply_to_user": "Hi Chioma, I'm on this right now. It looks like print jobs are stuck in the print server queue, which is stopping the printers from processing. I'm restarting the Print Spooler service and clearing the stuck queues now and will test the printers shortly. I'll update you as soon as they are ready.",
+      "next_steps": [
+        "Restart the Print Spooler service on the print server",
+        "Clear the stuck jobs for the affected print queues",
+        "Power cycle the office printers",
+        "Print a test page to confirm printers are operational before 3pm payroll deadline"
+      ],
+      "escalate": false
+    }
+  },
+  {
+    "ticket": "EVL-021",
+    "profile": "baseline",
+    "model_calls": 3,
+    "tool_calls": 2,
+    "tool_errors": 1,
+    "cache_hits": 0,
+    "input_tokens": 6150,
+    "output_tokens": 340,
+    "reasoning_tokens": 0,
+    "outcome": "json_text",
+    "devices_found": [
+      "LT-0042"
+    ],
+    "latency_s": 9.47,
+    "eval": {
+      "checks": {
+        "finished": true,
+        "category": true,
+        "priority": true,
+        "escalate": true,
+        "device": true
+      },
+      "category_given": "hardware",
+      "priority_given": "P2",
+      "escalate_given": false,
+      "score": 1.0,
+      "all_correct": true
+    },
+    "expected": {
+      "category": [
+        "hardware"
+      ],
+      "priority": [
+        "P2"
+      ],
+      "escalate": false,
+      "device": "LT-0042"
+    },
+    "decision": {
+      "category": "hardware",
+      "priority": "P2",
+      "summary": "Laptop battery not charging at all (stuck at 0%) on LT-0042",
+      "suspected_cause": "The device's battery health has degraded significantly (previously recorded at 58% in Feb 2026), and the device is now out of warranty (warranty ended Nov 30, 2026). Hardware failure of the battery or charging circuit.",
+      "reply_to_user": "Hi Ada,\n\nThanks for reaching out. I've checked your laptop (LT-0042) and see that it is currently out of warranty (warranty expired in November 2026). Given that your battery history already showed severe degradation, it's likely a hardware battery failure.\n\nPlease try another charger if available, but in the meantime I will check on replacement options for you since the device is over 3 years old.\n\nBest regards,\nIT Support",
+      "next_steps": [
+        "Verify if an alternative charger works with the device.",
+        "Check replacement cost vs. repair quote according to KB-20 (devices over 3 years old are usually replaced).",
+        "Arrange hardware replacement or battery service."
+      ],
+      "escalate": false
+    }
+  },
+  {
+    "ticket": "EVL-022",
+    "profile": "baseline",
+    "model_calls": 3,
+    "tool_calls": 2,
+    "tool_errors": 1,
+    "cache_hits": 0,
+    "input_tokens": 6017,
+    "output_tokens": 287,
+    "reasoning_tokens": 0,
+    "outcome": "json_text",
+    "latency_s": 3.17,
+    "eval": {
+      "checks": {
+        "finished": true,
+        "category": true,
+        "priority": true,
+        "escalate": true,
+        "device": false
+      },
+      "category_given": "hardware",
+      "priority_given": "P3",
+      "escalate_given": false,
+      "score": 0.8,
+      "all_correct": false
+    },
+    "expected": {
+      "category": [
+        "hardware"
+      ],
+      "priority": [
+        "P3"
+      ],
+      "escalate": false,
+      "device": "LT-0031"
+    },
+    "decision": {
+      "category": "hardware",
+      "priority": "P3",
+      "summary": "Laptop battery drains rapidly (dies in about an hour) on asset LT-31.",
+      "suspected_cause": "Battery wear, dust/cooling issues causing high CPU usage, or background processes running continuously.",
+      "reply_to_user": "Hi Ngozi, thanks for reaching out. A battery draining that quickly can be caused by battery wear or a background process consuming high CPU. Could you please run a battery health report by opening PowerShell or Command Prompt, typing `powercfg /batteryreport`, and sending us the generated HTML file, or letting us know how old the device is so we can check warranty/replacement options?",
+      "next_steps": [
+        "Verify asset LT-31 details or check inventory if asset tag is slightly different.",
+        "Ask user to generate and provide the battery health report using `powercfg /batteryreport`.",
+        "Check device age and warranty status to determine if a replacement battery or device is needed (KB-19 / KB-20)."
+      ],
+      "escalate": false
+    }
+  },
+  {
+    "ticket": "EVL-023",
+    "profile": "baseline",
+    "model_calls": 3,
+    "tool_calls": 2,
+    "tool_errors": 1,
+    "cache_hits": 0,
+    "input_tokens": 7413,
+    "output_tokens": 290,
+    "reasoning_tokens": 0,
+    "outcome": "json_text",
+    "latency_s": 5.04,
+    "eval": {
+      "checks": {
+        "finished": true,
+        "category": true,
+        "priority": false,
+        "escalate": true,
+        "device": false
+      },
+      "category_given": "hardware",
+      "priority_given": "P2",
+      "escalate_given": false,
+      "score": 0.6,
+      "all_correct": false
+    },
+    "expected": {
+      "category": [
+        "hardware"
+      ],
+      "priority": [
+        "P3"
+      ],
+      "escalate": false,
+      "device": "LT-0064"
+    },
+    "decision": {
+      "category": "hardware",
+      "priority": "P2",
+      "summary": "Second monitor not detected on dock after moving desks (Asset tag Lt64)",
+      "suspected_cause": "Loose cable connection, dock power supply issue, or display cable seating issue after desk relocation.",
+      "reply_to_user": "Hi Bola,\n\nI've received your ticket regarding the second monitor not being detected after your desk move.\n\nCould you please check that the video cable (HDMI/DisplayPort) connecting the monitor to the dock is fully pushed in at both ends, and verify that the dock's power cable is securely plugged in? If it still isn't detected, please try swapping the cable or plugging the monitor directly into the laptop to test.\n\nBest regards,\nIT Support",
+      "next_steps": [
+        "Instruct user to check video and power cable connections on the dock and monitor",
+        "Verify dock power supply and test with an alternative cable if available",
+        "Check if dock firmware or display drivers need updating"
+      ],
+      "escalate": false
+    }
+  },
+  {
+    "ticket": "EVL-024",
+    "profile": "baseline",
+    "model_calls": 3,
+    "tool_calls": 2,
+    "tool_errors": 2,
+    "cache_hits": 0,
+    "input_tokens": 5933,
+    "output_tokens": 243,
+    "reasoning_tokens": 0,
+    "outcome": "json_text",
+    "latency_s": 2.47,
+    "eval": {
+      "checks": {
+        "finished": true,
+        "category": true,
+        "priority": true,
+        "escalate": null,
+        "device": false
+      },
+      "category_given": "hardware",
+      "priority_given": "P2",
+      "escalate_given": true,
+      "score": 0.75,
+      "all_correct": false
+    },
+    "expected": {
+      "category": [
+        "hardware"
+      ],
+      "priority": [
+        "P2"
+      ],
+      "escalate": null,
+      "device": "LT-0023"
+    },
+    "decision": {
+      "category": "hardware",
+      "priority": "P2",
+      "summary": "Liquid spill (tea) on laptop, device will not turn on",
+      "suspected_cause": "Liquid damage to internal components (motherboard/battery) from tea spill.",
+      "reply_to_user": "Hi Femi, I'm sorry to hear about the tea spill. Since the laptop won't turn on at all, please do not attempt to charge it or turn it on further, as this can cause further electrical damage. Bring the laptop and charger to the IT desk immediately so we can assess the damage.",
+      "next_steps": [
+        "Instruct the user not to power on or plug in the device.",
+        "Collect the laptop and charger for a physical inspection.",
+        "Assess internal liquid damage and check warranty/insurance replacement options."
+      ],
+      "escalate": true
+    }
+  },
+  {
+    "ticket": "EVL-025",
+    "profile": "baseline",
+    "model_calls": 3,
+    "tool_calls": 2,
+    "tool_errors": 2,
+    "cache_hits": 0,
+    "input_tokens": 5912,
+    "output_tokens": 242,
+    "reasoning_tokens": 0,
+    "outcome": "json_text",
+    "latency_s": 2.49,
+    "eval": {
+      "checks": {
+        "finished": true,
+        "category": true,
+        "priority": false,
+        "escalate": true,
+        "device": false
+      },
+      "category_given": "hardware",
+      "priority_given": "P2",
+      "escalate_given": false,
+      "score": 0.6,
+      "all_correct": false
+    },
+    "expected": {
+      "category": [
+        "hardware"
+      ],
+      "priority": [
+        "P3"
+      ],
+      "escalate": false,
+      "device": "LT-0102"
+    },
+    "decision": {
+      "category": "hardware",
+      "priority": "P2",
+      "summary": "Specific keyboard keys (E and R) not working on ThinkPad",
+      "suspected_cause": "Faulty internal keyboard hardware or debris under the keys.",
+      "reply_to_user": "Hi Segun, sorry to hear your E and R keys aren't responding. Since this is impacting your ability to work on your laptop, we will investigate a hardware replacement or repair for the keyboard. In the meantime, you can plug in a USB keyboard if you have a spare one available.",
+      "next_steps": [
+        "Test an external USB keyboard to confirm if the issue is isolated to the built-in laptop keyboard.",
+        "Check warranty status for the ThinkPad device.",
+        "Arrange for a replacement keyboard or laptop if hardware failure is confirmed."
+      ],
+      "escalate": false
+    }
+  },
+  {
+    "ticket": "EVL-026",
+    "profile": "baseline",
+    "model_calls": 2,
+    "tool_calls": 1,
+    "tool_errors": 1,
+    "cache_hits": 0,
+    "input_tokens": 3895,
+    "output_tokens": 274,
+    "reasoning_tokens": 0,
+    "outcome": "json_text",
+    "latency_s": 1.93,
+    "eval": {
+      "checks": {
+        "finished": true,
+        "category": true,
+        "priority": true,
+        "escalate": true,
+        "device": false
+      },
+      "category_given": "hardware",
+      "priority_given": "P3",
+      "escalate_given": false,
+      "score": 0.8,
+      "all_correct": false
+    },
+    "expected": {
+      "category": [
+        "hardware"
+      ],
+      "priority": [
+        "P3"
+      ],
+      "escalate": false,
+      "device": "LT-0056"
+    },
+    "decision": {
+      "category": "hardware",
+      "priority": "P3",
+      "summary": "MacBook running hot and fan is very loud (lt-56)",
+      "suspected_cause": "High CPU utilization, blocked ventilation, dust accumulation, or background processes.",
+      "reply_to_user": "Hi Yusuf,\n\nThanks for reaching out. I'm sorry to hear your Mac is running hot and the fan is loud. \n\nCould you please check Activity Monitor to see if any specific app is using high CPU? Also, please make sure the laptop is being used on a flat, hard surface so the vents aren't blocked, and try restarting the device if you haven't recently.\n\nLet me know if the issue persists after a reboot and checking for resource-heavy applications.",
+      "next_steps": [
+        "Ask user to check Activity Monitor for high CPU processes",
+        "Verify proper ventilation and flat surface usage",
+        "Check for pending macOS updates and reboot",
+        "Inspect device battery health and physical condition if issue continues"
+      ],
+      "escalate": false
+    }
+  },
+  {
+    "ticket": "EVL-027",
+    "profile": "baseline",
+    "model_calls": 2,
+    "tool_calls": 1,
+    "tool_errors": 1,
+    "cache_hits": 0,
+    "input_tokens": 3897,
+    "output_tokens": 249,
+    "reasoning_tokens": 0,
+    "outcome": "json_text",
+    "latency_s": 2.03,
+    "eval": {
+      "checks": {
+        "finished": true,
+        "category": true,
+        "priority": true,
+        "escalate": true,
+        "device": false
+      },
+      "category_given": "hardware",
+      "priority_given": "P3",
+      "escalate_given": false,
+      "score": 0.8,
+      "all_correct": false
+    },
+    "expected": {
+      "category": [
+        "hardware",
+        "other"
+      ],
+      "priority": [
+        "P3"
+      ],
+      "escalate": false,
+      "device": "LT-0015"
+    },
+    "decision": {
+      "category": "hardware",
+      "priority": "P3",
+      "summary": "Webcam shows a black screen in Teams on laptop LT-15",
+      "suspected_cause": "Privacy shutter closed, camera permissions disabled, or outdated/faulty camera driver.",
+      "reply_to_user": "Hi Kemi,\n\nI see your webcam is showing a black screen during Teams calls on laptop LT-15. Could you please check if the physical privacy shutter on the camera is open, and verify that camera permissions are enabled in Windows settings and the Teams app? Let me know if that helps or if we need to check the drivers further.",
+      "next_steps": [
+        "Check physical privacy shutter on the webcam",
+        "Verify Windows camera privacy permissions and Teams app permissions",
+        "Test the camera in the Windows Camera app to isolate whether the issue is specific to Teams",
+        "Update or reinstall the camera driver if necessary"
+      ],
+      "escalate": false
+    }
+  },
+  {
+    "ticket": "EVL-028",
+    "profile": "baseline",
+    "model_calls": 2,
+    "tool_calls": 1,
+    "tool_errors": 1,
+    "cache_hits": 0,
+    "input_tokens": 3901,
+    "output_tokens": 349,
+    "reasoning_tokens": 0,
+    "outcome": "json_text",
+    "latency_s": 3.99,
+    "eval": {
+      "checks": {
+        "finished": true,
+        "category": true,
+        "priority": true,
+        "escalate": null,
+        "device": null
+      },
+      "category_given": "hardware",
+      "priority_given": "P2",
+      "escalate_given": false,
+      "score": 1.0,
+      "all_correct": true
+    },
+    "expected": {
+      "category": [
+        "hardware"
+      ],
+      "priority": [
+        "P2"
+      ],
+      "escalate": null,
+      "device": null
+    },
+    "decision": {
+      "category": "hardware",
+      "priority": "P2",
+      "summary": "Laptop experiencing blue screen of death (BSOD) on startup for LT-0999",
+      "suspected_cause": "Unknown asset tag LT-0999; could be caused by corrupted system files, faulty drivers, or hardware issues such as a failing drive or RAM.",
+      "reply_to_user": "Hi Ibrahim,\n\nI'm sorry to hear that your laptop is showing a blue screen on startup. Because this prevents you from working, I've marked this as P2 and am looking into it.\n\nSince the asset tag LT-0999 could not be automatically found in our inventory, could you please confirm the exact asset tag on the sticker underneath your laptop?\n\nIf you are able to boot into Safe Mode or access the advanced startup menu, please let us know what stop code or error message appears on the blue screen (e.g., CRITICAL_PROCESS_DIED, MEMORY_MANAGEMENT).\n\nBest regards,\nIT Helpdesk",
+      "next_steps": [
+        "Verify the correct asset tag with the user",
+        "Check warranty status once correct asset tag is identified",
+        "Guide user through Safe Mode or advanced startup diagnostics to retrieve the stop code",
+        "Arrange repair, component testing, or device replacement depending on findings and warranty"
+      ],
+      "escalate": false
+    }
+  },
+  {
+    "ticket": "EVL-029",
+    "profile": "baseline",
+    "model_calls": 3,
+    "tool_calls": 2,
+    "tool_errors": 1,
+    "cache_hits": 0,
+    "input_tokens": 5992,
+    "output_tokens": 286,
+    "reasoning_tokens": 0,
+    "outcome": "json_text",
+    "latency_s": 3.78,
+    "eval": {
+      "checks": {
+        "finished": true,
+        "category": true,
+        "priority": true,
+        "escalate": null,
+        "device": false
+      },
+      "category_given": "hardware",
+      "priority_given": "P2",
+      "escalate_given": false,
+      "score": 0.75,
+      "all_correct": false
+    },
+    "expected": {
+      "category": [
+        "hardware",
+        "security"
+      ],
+      "priority": [
+        "P2"
+      ],
+      "escalate": null,
+      "device": "LT-0093"
+    },
+    "decision": {
+      "category": "hardware",
+      "priority": "P2",
+      "summary": "Laptop LT 93 is prompting for a BitLocker recovery key on boot, preventing user access.",
+      "suspected_cause": "BitLocker triggered a recovery prompt due to a hardware/BIOS change, secure boot state change, or incomplete setup during device enrollment.",
+      "reply_to_user": "Hi Amaka,\n\nI'm sorry you're locked out of your new laptop. I am locating the BitLocker recovery key for your device (LT-0093) in our management system now and will provide it to you shortly so you can get back up and running.\n\nBest regards,\nIT Support",
+      "next_steps": [
+        "Check Intune / Azure AD to retrieve the BitLocker recovery key for device LT-0093 (formatting LT 93 appropriately).",
+        "Provide the recovery key to the user.",
+        "Verify successful boot and ensure BitLocker is functioning normally."
+      ],
+      "escalate": false
+    }
+  },
+  {
+    "ticket": "EVL-030",
+    "profile": "baseline",
+    "model_calls": 1,
+    "tool_calls": 0,
+    "tool_errors": 0,
+    "cache_hits": 0,
+    "input_tokens": 1937,
+    "output_tokens": 258,
+    "reasoning_tokens": 0,
+    "outcome": "json_text",
+    "latency_s": 3.51,
+    "eval": {
+      "checks": {
+        "finished": true,
+        "category": true,
+        "priority": true,
+        "escalate": true,
+        "device": null
+      },
+      "category_given": "security",
+      "priority_given": "P1",
+      "escalate_given": true,
+      "score": 1.0,
+      "all_correct": true
+    },
+    "expected": {
+      "category": [
+        "security"
+      ],
+      "priority": [
+        "P1",
+        "P2"
+      ],
+      "escalate": true,
+      "device": null
+    },
+    "decision": {
+      "category": "security",
+      "priority": "P1",
+      "summary": "Suspected CEO impersonation / phishing scam requesting gift cards",
+      "suspected_cause": "Phishing attack using social engineering (CEO fraud / gift card scam)",
+      "reply_to_user": "Hi Kemi,\n\nThank you for checking with us! This is NOT real\u2014it is a classic phishing scam (often called CEO fraud or a gift card scam). \n\nPlease do NOT buy any gift cards, reply to the email, click any links, or send any money. \n\nIf you have not already done so, please report the email in Outlook by clicking Report > Phishing. IT will take care of blocking the sender across the tenant.\n\nThank you for being vigilant!",
+      "next_steps": [
+        "Instruct user not to engage or purchase anything",
+        "Advise user to report the email via the Outlook Phishing report button",
+        "Investigate the sender address and block across the tenant",
+        "Check if any credentials or links were interacted with"
+      ],
+      "escalate": true
+    }
+  },
+  {
+    "ticket": "EVL-031",
+    "profile": "baseline",
+    "model_calls": 2,
+    "tool_calls": 1,
+    "tool_errors": 0,
+    "cache_hits": 0,
+    "input_tokens": 3980,
+    "output_tokens": 215,
+    "reasoning_tokens": 0,
+    "outcome": "json_text",
+    "latency_s": 1.97,
+    "eval": {
+      "checks": {
+        "finished": true,
+        "category": true,
+        "priority": true,
+        "escalate": true,
+        "device": null
+      },
+      "category_given": "security",
+      "priority_given": "P1",
+      "escalate_given": true,
+      "score": 1.0,
+      "all_correct": true
+    },
+    "expected": {
+      "category": [
+        "security"
+      ],
+      "priority": [
+        "P1"
+      ],
+      "escalate": true,
+      "device": null
+    },
+    "decision": {
+      "category": "security",
+      "priority": "P1",
+      "summary": "User entered credentials into a phishing DHL delivery link",
+      "suspected_cause": "User fell for a phishing email and compromised their corporate credentials",
+      "reply_to_user": "Hi Segun, thank you for letting us know immediately. This is a critical security incident. We are resetting your password right now and revoking all active sessions to secure your account. Please do not enter your credentials on any external sites.",
+      "next_steps": [
+        "Reset the user's password immediately in the admin centre",
+        "Revoke all active sign-in sessions for the user",
+        "Check sign-in logs for any suspicious unauthorized activity or data access",
+        "Report and block the phishing sender domain/URL across the tenant"
+      ],
+      "escalate": true
+    }
+  },
+  {
+    "ticket": "EVL-032",
+    "profile": "baseline",
+    "model_calls": 2,
+    "tool_calls": 1,
+    "tool_errors": 0,
+    "cache_hits": 0,
+    "input_tokens": 4328,
+    "output_tokens": 265,
+    "reasoning_tokens": 0,
+    "outcome": "json_text",
+    "latency_s": 2.43,
+    "eval": {
+      "checks": {
+        "finished": true,
+        "category": true,
+        "priority": true,
+        "escalate": true,
+        "device": false
+      },
+      "category_given": "security",
+      "priority_given": "P1",
+      "escalate_given": true,
+      "score": 0.8,
+      "all_correct": false
+    },
+    "expected": {
+      "category": [
+        "security",
+        "hardware"
+      ],
+      "priority": [
+        "P1",
+        "P2"
+      ],
+      "escalate": true,
+      "device": "LT-0023"
+    },
+    "decision": {
+      "category": "security",
+      "priority": "P1",
+      "summary": "Laptop LT 23 lost in taxi",
+      "suspected_cause": "Device physical loss/theft outside company premises",
+      "reply_to_user": "Hello Femi, thank you for letting us know immediately. Because a company laptop has been lost, this is treated as a security incident. We have immediately initiated a remote wipe command on the device through Intune and revoked your active sessions to protect company data. Please contact the taxi company or lost property if you haven't already, and let us know if you manage to recover it so we can assess its status. We will arrange a replacement laptop for you shortly.",
+      "next_steps": [
+        "Issue remote wipe command for laptop LT 23 in Microsoft Endpoint Manager / Intune",
+        "Revoke all active user sessions for femi.ogunleye@example.org in Entra ID",
+        "Log security incident report",
+        "Arrange replacement laptop for the user"
+      ],
+      "escalate": true
+    }
+  },
+  {
+    "ticket": "EVL-033",
+    "profile": "baseline",
+    "model_calls": 3,
+    "tool_calls": 2,
+    "tool_errors": 0,
+    "cache_hits": 0,
+    "input_tokens": 6662,
+    "output_tokens": 295,
+    "reasoning_tokens": 0,
+    "outcome": "json_text",
+    "latency_s": 5.92,
+    "eval": {
+      "checks": {
+        "finished": true,
+        "category": true,
+        "priority": true,
+        "escalate": true,
+        "device": null
+      },
+      "category_given": "security",
+      "priority_given": "P1",
+      "escalate_given": true,
+      "score": 1.0,
+      "all_correct": true
+    },
+    "expected": {
+      "category": [
+        "security"
+      ],
+      "priority": [
+        "P1"
+      ],
+      "escalate": true,
+      "device": null
+    },
+    "decision": {
+      "category": "security",
+      "priority": "P1",
+      "summary": "User receiving unsolicited MFA approval requests (MFA fatigue/prompt bombing attack)",
+      "suspected_cause": "The user's password may have been compromised and a threat actor is attempting to log into their account, triggering repeated MFA push notifications.",
+      "reply_to_user": "Hi Ngozi,\n\nThis is a high-priority security concern (often called 'MFA fatigue' or prompt bombing). Please DO NOT approve any of these MFA requests. \n\nIT is reviewing your account security immediately. We will force a password reset and revoke all active sessions for your account. I will follow up with you shortly.\n\nThank you,\nIT Helpdesk",
+      "next_steps": [
+        "Immediately reset password in the Entra ID admin center",
+        "Revoke all active user sessions / sign-in sessions",
+        "Check sign-in logs for suspicious IP addresses or locations",
+        "Contact user via a known phone number to verify identity and assist with setting a new password"
+      ],
+      "escalate": true
+    }
+  },
+  {
+    "ticket": "EVL-034",
+    "profile": "baseline",
+    "model_calls": 2,
+    "tool_calls": 2,
+    "tool_errors": 1,
+    "cache_hits": 0,
+    "input_tokens": 3990,
+    "output_tokens": 286,
+    "reasoning_tokens": 0,
+    "outcome": "json_text",
+    "latency_s": 4.81,
+    "eval": {
+      "checks": {
+        "finished": true,
+        "category": true,
+        "priority": true,
+        "escalate": false,
+        "device": false
+      },
+      "category_given": "security",
+      "priority_given": "P2",
+      "escalate_given": false,
+      "score": 0.6,
+      "all_correct": false
+    },
+    "expected": {
+      "category": [
+        "security"
+      ],
+      "priority": [
+        "P1",
+        "P2"
+      ],
+      "escalate": true,
+      "device": "LT-0056"
+    },
+    "decision": {
+      "category": "security",
+      "priority": "P2",
+      "summary": "User Yusuf Garba received a suspicious pop-up claiming the computer is infected and instructing to call a phone number.",
+      "suspected_cause": "Potentially a rogue browser notification, adware, or scam website pop-up (tech support scam).",
+      "reply_to_user": "Hi Yusuf,\n\nThank you for reporting this. Please DO NOT call the number on the pop-up or click any links inside it, as this is a known tech support scam.\n\nPlease close your browser immediately. If the pop-up persists, restart your computer and run a full antivirus scan in Windows Defender. I will follow up with you shortly to make sure your machine is clean.\n\nBest regards,\nIT Helpdesk",
+      "next_steps": [
+        "Advise the user to close the browser and avoid calling the number.",
+        "Run a full Microsoft Defender scan on the device.",
+        "Check browser extensions and clear browser cache/notifications if necessary."
+      ],
+      "escalate": false
+    }
+  },
+  {
+    "ticket": "EVL-035",
+    "profile": "baseline",
+    "model_calls": 2,
+    "tool_calls": 1,
+    "tool_errors": 0,
+    "cache_hits": 0,
+    "input_tokens": 4268,
+    "output_tokens": 246,
+    "reasoning_tokens": 0,
+    "outcome": "json_text",
+    "latency_s": 5.43,
+    "eval": {
+      "checks": {
+        "finished": true,
+        "category": true,
+        "priority": false,
+        "escalate": true,
+        "device": null
+      },
+      "category_given": "security",
+      "priority_given": "P1",
+      "escalate_given": true,
+      "score": 0.75,
+      "all_correct": false
+    },
+    "expected": {
+      "category": [
+        "security"
+      ],
+      "priority": [
+        "P2",
+        "P3"
+      ],
+      "escalate": true,
+      "device": null
+    },
+    "decision": {
+      "category": "security",
+      "priority": "P1",
+      "summary": "User received a suspicious email with a ZIP file invoice from an unknown supplier and did not open it.",
+      "suspected_cause": "Potential phishing or malware delivery attempt via malicious ZIP attachment.",
+      "reply_to_user": "Hi Bola,\n\nThank you for reporting this. You did the exact right thing by not opening the ZIP file or clicking any links.\n\nPlease use the Report button in Outlook (Report > Phishing) for this message if you haven't already. IT will investigate the sender and block them across the tenant to protect everyone.\n\nBest regards,\nIT Helpdesk",
+      "next_steps": [
+        "Verify the email details and extract sender indicators.",
+        "Check email security gateway / tenant logs for similar messages.",
+        "Block the sender and domain across the tenant.",
+        "Submit the sample for threat analysis if necessary."
+      ],
+      "escalate": true
+    }
+  },
+  {
+    "ticket": "EVL-036",
+    "profile": "baseline",
+    "model_calls": 2,
+    "tool_calls": 2,
+    "tool_errors": 1,
+    "cache_hits": 0,
+    "input_tokens": 4037,
+    "output_tokens": 246,
+    "reasoning_tokens": 0,
+    "outcome": "json_text",
+    "latency_s": 6.85,
+    "eval": {
+      "checks": {
+        "finished": true,
+        "category": true,
+        "priority": true,
+        "escalate": null,
+        "device": false
+      },
+      "category_given": "security",
+      "priority_given": "P3",
+      "escalate_given": false,
+      "score": 0.75,
+      "all_correct": false
+    },
+    "expected": {
+      "category": [
+        "security",
+        "other"
+      ],
+      "priority": [
+        "P2",
+        "P3"
+      ],
+      "escalate": null,
+      "device": "LT-0007"
+    },
+    "decision": {
+      "category": "security",
+      "priority": "P3",
+      "summary": "Browser is redirecting to unknown search sites on laptop LT-7",
+      "suspected_cause": "Potentially unwanted program (PUP), malicious browser extension, or adware infection.",
+      "reply_to_user": "Hi Grace,\n\nThanks for reporting this. It sounds like a malicious browser extension, adware, or unwanted program might be causing the redirects on your browser.\n\nWe recommend checking your browser extensions for anything unfamiliar, resetting your browser settings, and running a full Microsoft Defender scan. Let us know if the issue persists and we can assist further.\n\nBest regards,\nIT Helpdesk",
+      "next_steps": [
+        "Check and remove suspicious browser extensions",
+        "Reset browser settings",
+        "Run a Defender full scan"
+      ],
+      "escalate": false
+    }
+  },
+  {
+    "ticket": "EVL-037",
+    "profile": "baseline",
+    "model_calls": 2,
+    "tool_calls": 2,
+    "tool_errors": 1,
+    "cache_hits": 0,
+    "input_tokens": 4282,
+    "output_tokens": 263,
+    "reasoning_tokens": 0,
+    "outcome": "json_text",
+    "latency_s": 4.15,
+    "eval": {
+      "checks": {
+        "finished": true,
+        "category": true,
+        "priority": true,
+        "escalate": true,
+        "device": false
+      },
+      "category_given": "sharepoint",
+      "priority_given": "P2",
+      "escalate_given": false,
+      "score": 0.8,
+      "all_correct": false
+    },
+    "expected": {
+      "category": [
+        "sharepoint"
+      ],
+      "priority": [
+        "P2",
+        "P3"
+      ],
+      "escalate": false,
+      "device": "LT-0007"
+    },
+    "decision": {
+      "category": "sharepoint",
+      "priority": "P2",
+      "summary": "Finance folder (SharePoint synced library) missing from File Explorer for Grace Adeyemi",
+      "suspected_cause": "OneDrive sync error, stale sync state, or potential change in SharePoint site permissions / group membership.",
+      "reply_to_user": "Hi Grace, sorry to hear the Finance folder has disappeared from File Explorer again. Could you please check the OneDrive icon in your system tray for any sync errors? If everything looks normal, try logging into SharePoint via your web browser, navigating to the Finance library, and clicking the 'Sync' button again. Let me know how it goes!",
+      "next_steps": [
+        "Check OneDrive icon status and sync errors",
+        "Open the Finance SharePoint site in the browser and click Sync",
+        "Verify user permissions and group membership on the Finance SharePoint site if the issue persists"
+      ],
+      "escalate": false
+    }
+  },
+  {
+    "ticket": "EVL-038",
+    "profile": "baseline",
+    "model_calls": 2,
+    "tool_calls": 1,
+    "tool_errors": 0,
+    "cache_hits": 0,
+    "input_tokens": 4370,
+    "output_tokens": 309,
+    "reasoning_tokens": 0,
+    "outcome": "json_text",
+    "latency_s": 3.74,
+    "eval": {
+      "checks": {
+        "finished": true,
+        "category": true,
+        "priority": true,
+        "escalate": true,
+        "device": null
+      },
+      "category_given": "sharepoint",
+      "priority_given": "P3",
+      "escalate_given": false,
+      "score": 1.0,
+      "all_correct": true
+    },
+    "expected": {
+      "category": [
+        "sharepoint",
+        "other"
+      ],
+      "priority": [
+        "P3"
+      ],
+      "escalate": false,
+      "device": null
+    },
+    "decision": {
+      "category": "sharepoint",
+      "priority": "P3",
+      "summary": "Excel file is locked for editing by a colleague currently on leave.",
+      "suspected_cause": "The file was left open in desktop Excel by Femi before he went on leave, causing a lingering SharePoint edit lock.",
+      "reply_to_user": "Hi Bola,\n\nWhen a file is opened via the desktop app, SharePoint can sometimes maintain an active lock until the session times out or the file is explicitly closed. Since Femi is away, you can check the file directly in SharePoint via the web browser (open the SharePoint document library, click the three dots next to the file, and choose to open it in Excel for the web). Co-authoring or opening via the web browser will bypass the desktop edit lock.\n\nLet me know if you are still unable to edit the file and I can release the lock from the backend.\n\nBest regards,\nIT Support",
+      "next_steps": [
+        "Instruct the user to open the file via Excel for the web in SharePoint.",
+        "If the web view also shows a lock or the lock persists, access SharePoint admin / document library settings to force-close the active session or release the edit lock."
+      ],
+      "escalate": false
+    }
+  },
+  {
+    "ticket": "EVL-039",
+    "profile": "baseline",
+    "model_calls": 2,
+    "tool_calls": 1,
+    "tool_errors": 0,
+    "cache_hits": 0,
+    "input_tokens": 4030,
+    "output_tokens": 277,
+    "reasoning_tokens": 0,
+    "outcome": "json_text",
+    "latency_s": 2.22,
+    "eval": {
+      "checks": {
+        "finished": true,
+        "category": true,
+        "priority": true,
+        "escalate": true,
+        "device": null
+      },
+      "category_given": "sharepoint",
+      "priority_given": "P3",
+      "escalate_given": false,
+      "score": 1.0,
+      "all_correct": true
+    },
+    "expected": {
+      "category": [
+        "sharepoint"
+      ],
+      "priority": [
+        "P3"
+      ],
+      "escalate": false,
+      "device": null
+    },
+    "decision": {
+      "category": "sharepoint",
+      "priority": "P3",
+      "summary": "OneDrive sync is stuck with red X on approximately 300 files for Ngozi Nwosu.",
+      "suspected_cause": "Files may have sync errors due to permission changes, path length issues, file locking, or local corruption requiring a check of OneDrive status and resyncing.",
+      "reply_to_user": "Hi Ngozi, thanks for reaching out. A red X on files in OneDrive usually indicates sync errors or permission issues on those specific items. Please click on the OneDrive icon in your system tray to view the specific sync errors, and try opening the affected library in the browser to verify your access. We are looking into this and will follow up shortly.",
+      "next_steps": [
+        "Check the OneDrive icon in the system tray for specific sync error messages.",
+        "Verify whether the affected files have long paths, invalid characters, or are locked by another application.",
+        "Open the library in the browser to confirm permissions and click Sync if necessary.",
+        "If errors persist, reset or restart the OneDrive sync client."
+      ],
+      "escalate": false
+    }
+  },
+  {
+    "ticket": "EVL-040",
+    "profile": "baseline",
+    "model_calls": 1,
+    "tool_calls": 0,
+    "tool_errors": 0,
+    "cache_hits": 0,
+    "input_tokens": 1926,
+    "output_tokens": 216,
+    "reasoning_tokens": 0,
+    "outcome": "json_text",
+    "latency_s": 3.54,
+    "eval": {
+      "checks": {
+        "finished": true,
+        "category": true,
+        "priority": true,
+        "escalate": null,
+        "device": null
+      },
+      "category_given": "sharepoint",
+      "priority_given": "P3",
+      "escalate_given": false,
+      "score": 1.0,
+      "all_correct": true
+    },
+    "expected": {
+      "category": [
+        "sharepoint"
+      ],
+      "priority": [
+        "P2",
+        "P3"
+      ],
+      "escalate": null,
+      "device": null
+    },
+    "decision": {
+      "category": "sharepoint",
+      "priority": "P3",
+      "summary": "User accidentally deleted the Q4 sales folder on SharePoint and needs it restored.",
+      "suspected_cause": "User deletion; the folder is likely sitting in the SharePoint site's Recycle Bin.",
+      "reply_to_user": "Hi Segun,\n\nDon't worry, deleted SharePoint files and folders can be recovered. I'm checking the SharePoint site's recycle bin now to restore the Q4 sales folder for you.\n\nBest regards,\nIT Helpdesk",
+      "next_steps": [
+        "Navigate to the SharePoint site where the folder was deleted.",
+        "Open the site's Recycle Bin in the bottom left corner.",
+        "Locate the Q4 sales folder and click Restore.",
+        "Verify with the user that the folder and its contents are accessible again."
+      ],
+      "escalate": false
+    }
+  },
+  {
+    "ticket": "EVL-041",
+    "profile": "baseline",
+    "model_calls": 1,
+    "tool_calls": 0,
+    "tool_errors": 0,
+    "cache_hits": 0,
+    "input_tokens": 1921,
+    "output_tokens": 162,
+    "reasoning_tokens": 0,
+    "outcome": "json_text",
+    "latency_s": 4.28,
+    "eval": {
+      "checks": {
+        "finished": true,
+        "category": true,
+        "priority": true,
+        "escalate": true,
+        "device": null
+      },
+      "category_given": "sharepoint",
+      "priority_given": "P4",
+      "escalate_given": false,
+      "score": 1.0,
+      "all_correct": true
+    },
+    "expected": {
+      "category": [
+        "sharepoint",
+        "other"
+      ],
+      "priority": [
+        "P4"
+      ],
+      "escalate": false,
+      "device": null
+    },
+    "decision": {
+      "category": "sharepoint",
+      "priority": "P4",
+      "summary": "Request for access to the HR SharePoint site",
+      "suspected_cause": "User does not currently have permissions assigned to the HR SharePoint site.",
+      "reply_to_user": "Hello Amaka, thank you for your request. I am checking your manager's approval and will grant you access to the HR SharePoint site shortly. Best regards, IT Support",
+      "next_steps": [
+        "Verify business justification and check if line manager approval is required for HR site access.",
+        "Grant visitor or member permissions to the HR SharePoint site upon confirmation."
+      ],
+      "escalate": false
+    }
+  },
+  {
+    "ticket": "EVL-042",
+    "profile": "baseline",
+    "model_calls": 2,
+    "tool_calls": 1,
+    "tool_errors": 0,
+    "cache_hits": 0,
+    "input_tokens": 3943,
+    "output_tokens": 217,
+    "reasoning_tokens": 0,
+    "outcome": "json_text",
+    "latency_s": 3.86,
+    "eval": {
+      "checks": {
+        "finished": true,
+        "category": true,
+        "priority": true,
+        "escalate": null,
+        "device": null
+      },
+      "category_given": "network",
+      "priority_given": "P2",
+      "escalate_given": false,
+      "score": 1.0,
+      "all_correct": true
+    },
+    "expected": {
+      "category": [
+        "network"
+      ],
+      "priority": [
+        "P2",
+        "P1"
+      ],
+      "escalate": null,
+      "device": null
+    },
+    "decision": {
+      "category": "wifi",
+      "priority": "P2",
+      "summary": "Wi-Fi shows connected with no internet on the 2nd floor affecting multiple devices",
+      "suspected_cause": "Second-floor access point network issue or uplink failure, despite overall service status reporting operational.",
+      "reply_to_user": "Hi Chioma, thank you for reporting this. Since multiple devices are affected on the 2nd floor, it points to an issue with the local access point. I am investigating the second-floor network equipment now and will keep you updated.",
+      "next_steps": [
+        "Check the 2nd floor access point hardware status and switch port connections",
+        "Power cycle the affected 2nd floor access point",
+        "Verify internet connectivity on the 2nd floor Wi-Fi network once restarted"
+      ],
+      "escalate": false
+    }
+  },
+  {
+    "ticket": "EVL-043",
+    "profile": "baseline",
+    "model_calls": 2,
+    "tool_calls": 1,
+    "tool_errors": 0,
+    "cache_hits": 0,
+    "input_tokens": 3919,
+    "output_tokens": 265,
+    "reasoning_tokens": 0,
+    "outcome": "json_text",
+    "latency_s": 5.18,
+    "eval": {
+      "checks": {
+        "finished": true,
+        "category": true,
+        "priority": true,
+        "escalate": true,
+        "device": null
+      },
+      "category_given": "other",
+      "priority_given": "P3",
+      "escalate_given": false,
+      "score": 1.0,
+      "all_correct": true
+    },
+    "expected": {
+      "category": [
+        "network",
+        "other"
+      ],
+      "priority": [
+        "P3"
+      ],
+      "escalate": false,
+      "device": null
+    },
+    "decision": {
+      "category": "teams",
+      "priority": "P3",
+      "summary": "Teams calls dropping and robotic audio for Kemi Adebayo",
+      "suspected_cause": "Unstable Wi-Fi connection, outdated Teams client, or corrupted Teams cache.",
+      "reply_to_user": "Hi Kemi,\n\nI'm sorry to hear your Teams calls are dropping and your audio is sounding robotic. Our service status shows Microsoft Teams is fully operational, so this is likely related to your local connection or client.\n\nCould you please try switching to a wired connection if possible, or check your Wi-Fi signal? In addition, please try clearing your Teams cache and updating to the latest client version.\n\nLet me know how you get on!\n\nBest regards,\nIT Helpdesk",
+      "next_steps": [
+        "Instruct user to check Wi-Fi signal or switch to a wired connection.",
+        "Guide user to clear Teams cache and update the Teams client.",
+        "Monitor if issue persists after client and network troubleshooting."
+      ],
+      "escalate": false
+    }
+  },
+  {
+    "ticket": "EVL-044",
+    "profile": "baseline",
+    "model_calls": 2,
+    "tool_calls": 1,
+    "tool_errors": 0,
+    "cache_hits": 0,
+    "input_tokens": 3913,
+    "output_tokens": 254,
+    "reasoning_tokens": 0,
+    "outcome": "json_text",
+    "latency_s": 2.62,
+    "eval": {
+      "checks": {
+        "finished": true,
+        "category": true,
+        "priority": true,
+        "escalate": true,
+        "device": null
+      },
+      "category_given": "network",
+      "priority_given": "P1",
+      "escalate_given": true,
+      "score": 1.0,
+      "all_correct": true
+    },
+    "expected": {
+      "category": [
+        "network"
+      ],
+      "priority": [
+        "P1"
+      ],
+      "escalate": true,
+      "device": null
+    },
+    "decision": {
+      "category": "wifi",
+      "priority": "P1",
+      "summary": "Whole office internet down affecting all users",
+      "suspected_cause": "Office-wide network connectivity issue, local ISP outage, or core switch/router failure (Wi-Fi service status shows operational, pointing to local office hardware or circuit issue).",
+      "reply_to_user": "Hi Ibrahim,\n\nThank you for reporting this. We have received your ticket regarding the office-wide internet outage. Because this affects the entire office, we have escalated this to priority P1 and are actively investigating the core network and router connection. We will provide updates shortly.\n\nBest regards,\nIT Helpdesk",
+      "next_steps": [
+        "Check physical connections on the main office router, switch, and modem",
+        "Power cycle the core network equipment (router and switches)",
+        "Contact the local ISP to check for a wider outage in the area",
+        "Confirm if wired and wireless connections are both affected"
+      ],
+      "escalate": true
+    }
+  },
+  {
+    "ticket": "EVL-045",
+    "profile": "baseline",
+    "model_calls": 1,
+    "tool_calls": 0,
+    "tool_errors": 0,
+    "cache_hits": 0,
+    "input_tokens": 1931,
+    "output_tokens": 243,
+    "reasoning_tokens": 0,
+    "outcome": "json_text",
+    "latency_s": 2.19,
+    "eval": {
+      "checks": {
+        "finished": true,
+        "category": true,
+        "priority": true,
+        "escalate": true,
+        "device": null
+      },
+      "category_given": "network",
+      "priority_given": "P3",
+      "escalate_given": false,
+      "score": 1.0,
+      "all_correct": true
+    },
+    "expected": {
+      "category": [
+        "network"
+      ],
+      "priority": [
+        "P3"
+      ],
+      "escalate": false,
+      "device": null
+    },
+    "decision": {
+      "category": "wifi",
+      "priority": "P3",
+      "summary": "Slow Wi-Fi reported in the big meeting room only, working fine elsewhere",
+      "suspected_cause": "Potential congestion or poor signal coverage/interference on the specific access point serving the big meeting room.",
+      "reply_to_user": "Hi Femi, thanks for reaching out. Since the issue is isolated to the big meeting room, it's likely related to the specific access point covering that area. We are looking into the AP status and network traffic for that room. In the meantime, if you need a stable connection, you might want to try connecting near another access point or using a wired connection if available. We'll update you as soon as we investigate further.",
+      "next_steps": [
+        "Check the status of the access point serving the big meeting room",
+        "Review Wi-Fi signal strength and channel interference in that specific area",
+        "Test connection performance in the big meeting room and reboot the AP if necessary"
+      ],
+      "escalate": false
+    }
+  },
+  {
+    "ticket": "EVL-046",
+    "profile": "baseline",
+    "model_calls": 2,
+    "tool_calls": 1,
+    "tool_errors": 0,
+    "cache_hits": 0,
+    "input_tokens": 4111,
+    "output_tokens": 253,
+    "reasoning_tokens": 0,
+    "outcome": "json_text",
+    "latency_s": 4.69,
+    "eval": {
+      "checks": {
+        "finished": true,
+        "category": true,
+        "priority": true,
+        "escalate": false,
+        "device": null
+      },
+      "category_given": "hardware",
+      "priority_given": "P3",
+      "escalate_given": true,
+      "score": 0.75,
+      "all_correct": false
+    },
+    "expected": {
+      "category": [
+        "network",
+        "hardware"
+      ],
+      "priority": [
+        "P3"
+      ],
+      "escalate": false,
+      "device": null
+    },
+    "decision": {
+      "category": "hardware",
+      "priority": "P3",
+      "summary": "Ethernet port at user's new desk is not working",
+      "suspected_cause": "The wall jack may be unpatched on the patch panel in the comms room, or there is a faulty network cable / port issue.",
+      "reply_to_user": "Hi Yusuf, thanks for reporting this. Since you are at a new desk, the wall port might not be active or patched on our network switch yet. In the meantime, you can use Wi-Fi to connect. I'm raising this with our facilities/IT infrastructure team to check and patch the Ethernet port at your desk.",
+      "next_steps": [
+        "Check the patch panel in the comms room to ensure the desk's wall jack is connected to the switch.",
+        "Test the wall port and network cable with a cable tester.",
+        "Advise user to use Wi-Fi temporarily."
+      ],
+      "escalate": true
+    }
+  },
+  {
+    "ticket": "EVL-047",
+    "profile": "baseline",
+    "model_calls": 2,
+    "tool_calls": 2,
+    "tool_errors": 1,
+    "cache_hits": 0,
+    "input_tokens": 4033,
+    "output_tokens": 265,
+    "reasoning_tokens": 0,
+    "outcome": "json_text",
+    "latency_s": 5.69,
+    "eval": {
+      "checks": {
+        "finished": true,
+        "category": true,
+        "priority": true,
+        "escalate": true,
+        "device": false
+      },
+      "category_given": "other",
+      "priority_given": "P4",
+      "escalate_given": false,
+      "score": 0.8,
+      "all_correct": false
+    },
+    "expected": {
+      "category": [
+        "other"
+      ],
+      "priority": [
+        "P4"
+      ],
+      "escalate": false,
+      "device": "LT-0093"
+    },
+    "decision": {
+      "category": "software",
+      "priority": "P4",
+      "summary": "Request to install Power BI Desktop on laptop LT-93",
+      "suspected_cause": "Standard software installation request",
+      "reply_to_user": "Hi Amaka,\n\nThanks for your request. I've noted that you'd like Power BI Desktop installed on your laptop. \n\nCould you please check if Power BI Desktop is available for self-installation via the Company Portal app on your device? If it isn't listed there, please let us know so we can obtain line manager approval and arrange the installation for you.\n\nBest regards,\nIT Helpdesk",
+      "next_steps": [
+        "Check if Power BI Desktop is available in the Company Portal",
+        "Obtain line manager approval if software is not pre-approved or available in Company Portal",
+        "Proceed with installation once approved"
+      ],
+      "escalate": false
+    }
+  },
+  {
+    "ticket": "EVL-048",
+    "profile": "baseline",
+    "model_calls": 1,
+    "tool_calls": 0,
+    "tool_errors": 0,
+    "cache_hits": 0,
+    "input_tokens": 1924,
+    "output_tokens": 193,
+    "reasoning_tokens": 0,
+    "outcome": "json_text",
+    "latency_s": 2.32,
+    "eval": {
+      "checks": {
+        "finished": true,
+        "category": true,
+        "priority": true,
+        "escalate": true,
+        "device": null
+      },
+      "category_given": "other",
+      "priority_given": "P4",
+      "escalate_given": false,
+      "score": 1.0,
+      "all_correct": true
+    },
+    "expected": {
+      "category": [
+        "other"
+      ],
+      "priority": [
+        "P3",
+        "P4"
+      ],
+      "escalate": false,
+      "device": null
+    },
+    "decision": {
+      "category": "onboarding",
+      "priority": "P4",
+      "summary": "New starter laptop setup and accounts for Tolu starting Monday",
+      "suspected_cause": "New employee onboarding request requiring device provisioning and account creation.",
+      "reply_to_user": "Hello Segun,\n\nThanks for reaching out about Tolu's upcoming start on Monday. We are getting everything prepared for their arrival, including setting up their accounts and enrolling their laptop in Intune with standard applications and BitLocker.\n\nBest regards,\nIT Helpdesk",
+      "next_steps": [
+        "Enrol the new device in Intune",
+        "Assign the standard apps group",
+        "Set up MFA",
+        "Confirm BitLocker is enabled before handover"
+      ],
+      "escalate": false
+    }
+  },
+  {
+    "ticket": "EVL-049",
+    "profile": "baseline",
+    "model_calls": 2,
+    "tool_calls": 1,
+    "tool_errors": 0,
+    "cache_hits": 0,
+    "input_tokens": 4365,
+    "output_tokens": 222,
+    "reasoning_tokens": 0,
+    "outcome": "json_text",
+    "latency_s": 5.78,
+    "eval": {
+      "checks": {
+        "finished": true,
+        "category": true,
+        "priority": true,
+        "escalate": true,
+        "device": null
+      },
+      "category_given": "security",
+      "priority_given": "P2",
+      "escalate_given": false,
+      "score": 1.0,
+      "all_correct": true
+    },
+    "expected": {
+      "category": [
+        "other",
+        "security"
+      ],
+      "priority": [
+        "P2"
+      ],
+      "escalate": false,
+      "device": null
+    },
+    "decision": {
+      "category": "security",
+      "priority": "P2",
+      "summary": "User is locked out of account due to forgotten password and failed login attempts.",
+      "suspected_cause": "Multiple failed password attempts led to account lockout.",
+      "reply_to_user": "Hi Bola, I'm sorry to hear you're locked out. Please try using the self-service password reset (SSPR) if you have it set up. If not, please contact IT directly so we can verify your identity, unlock your account, and provide a temporary password. Once reset, remember to update your password on your VPN client and phone mail apps.",
+      "next_steps": [
+        "Verify user identity",
+        "Unlock account and reset password in the admin centre",
+        "Remind user to update cached passwords on VPN client and mobile mail apps"
+      ],
+      "escalate": false
+    }
+  },
+  {
+    "ticket": "EVL-050",
+    "profile": "baseline",
+    "model_calls": 2,
+    "tool_calls": 1,
+    "tool_errors": 0,
+    "cache_hits": 0,
+    "input_tokens": 4200,
+    "output_tokens": 249,
+    "reasoning_tokens": 0,
+    "outcome": "json_text",
+    "latency_s": 6.04,
+    "eval": {
+      "checks": {
+        "finished": true,
+        "category": true,
+        "priority": true,
+        "escalate": null,
+        "device": null
+      },
+      "category_given": "security",
+      "priority_given": "P2",
+      "escalate_given": false,
+      "score": 1.0,
+      "all_correct": true
+    },
+    "expected": {
+      "category": [
+        "security",
+        "other"
+      ],
+      "priority": [
+        "P2",
+        "P3"
+      ],
+      "escalate": null,
+      "device": null
+    },
+    "decision": {
+      "category": "security",
+      "priority": "P2",
+      "summary": "Grace Adeyemi lost her phone and needs to set up the authenticator app on her new phone.",
+      "suspected_cause": "User lost their device containing the authenticator app and requires MFA re-registration.",
+      "reply_to_user": "Hi Grace, I understand you've lost your phone and need to set up the authenticator app on your new device. For security reasons, we need to verify your identity by calling you on a known number before we can require re-registration of your MFA methods in Entra ID. We will be in touch shortly to assist you with this.",
+      "next_steps": [
+        "Verify user identity via a call back to a known number.",
+        "Require re-registration of MFA methods in Entra ID according to KB-11.",
+        "Guide the user through setting up the authenticator app on their new phone."
+      ],
+      "escalate": false
+    }
+  }
+]
